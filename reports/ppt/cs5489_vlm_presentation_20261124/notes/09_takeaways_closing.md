@@ -1,0 +1,3 @@
+[Speaker 3: Jianheng Qiao | 4:05–4:35]
+
+To wrap up, three takeaways stand out. First, fix geometry before retraining: zero-training Dual-Softmax slashes hubs 73% and lifts every model 5.2 to 8.4 points, while centering protects low-dim PCA. Second, respect the dual-encoder ceiling: lightweight hard negatives help in-domain, but spatial binding needs cross-attention VLM rerankers. Third, our SHA-256 splits, frozen configs, bootstrap tests, and 17 passing unit tests ensure full reproducibility. On behalf of Group X, thank you — happy to take questions!

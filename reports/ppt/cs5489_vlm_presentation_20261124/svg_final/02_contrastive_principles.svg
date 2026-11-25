@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" data-pptx-page-role="content" font-family="'Segoe UI', Arial, Helvetica, sans-serif">
+  <rect id="bg-canvas" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#FFFFFF" />
+  <rect id="deco-top-bar" data-pptx-role="decoration" x="0" y="0" width="1280" height="6" fill="#14284B" />
+  <line id="deco-header-rule" data-pptx-role="decoration" x1="56" y1="112" x2="1224" y2="112" stroke="#D5DCE4" stroke-width="1" />
+  <line id="deco-mid-rule" data-pptx-role="decoration" x1="640" y1="130" x2="640" y2="518" stroke="#D5DCE4" stroke-width="1" />
+
+  <g id="header" data-pptx-bounds="56 24 1168 82" font-weight="bold">
+    <text x="56" y="46" font-size="14" fill="#14284B" letter-spacing="1">PART 1 · CONTRASTIVE PRETRAINING PRINCIPLES · BENYI CHEN</text>
+    <text x="1224" y="46" text-anchor="end" font-size="14" fill="#526071">02 / 09</text>
+    <text x="56" y="92" font-family="Georgia, 'Times New Roman', serif" font-size="32" fill="#14284B">InfoNCE vs. Sigmoid: Contrastive Objectives in VLMs</text>
+  </g>
+
+  <g id="clip-header" data-pptx-bounds="56 130 562 86">
+    <rect x="56" y="130" width="562" height="82" rx="6" fill="#F4F6F9" />
+    <rect x="56" y="130" width="562" height="4" fill="#14284B" />
+    
+  <g transform="translate(76, 156) scale(1.16667)" fill="none" stroke="#14284B" stroke-width="2">
+    <path d="M7 20l10 0" />
+    <path d="M6 6l6 -1l6 1" />
+    <path d="M12 3l0 17" />
+    <path d="M9 12l-3 -6l-3 6a3 3 0 0 0 6 0" />
+    <path d="M21 12l-3 -6l-3 6a3 3 0 0 0 6 0" />
+  </g>
+    <text x="116" y="168" font-family="Georgia, 'Times New Roman', serif" font-size="21" font-weight="bold" fill="#14284B">CLIP — Symmetric InfoNCE</text>
+    <text x="116" y="196" font-size="15" fill="#526071">ViT-B/32 &amp; RN50 · batch-coupled N × N softmax loss</text>
+  </g>
+
+  <g id="formula-clip" data-pptx-replace-with="formula" data-pptx-x="56" data-pptx-y="224" data-pptx-width="562" data-pptx-height="112" data-pptx-bounds="56 224 562 112">
+    <metadata type="application/json">
+      {"latex":"\\mathcal{L}_{\\text{InfoNCE}} = -\\frac{1}{2N}\\sum_{i=1}^{N}\\left(\\log\\frac{e^{s_{ii}/\\tau}}{\\sum_j e^{s_{ij}/\\tau}} + \\log\\frac{e^{s_{ii}/\\tau}}{\\sum_j e^{s_{ji}/\\tau}}\\right)","display":"block","font_size":18,"color":"#14284B","align":"center"}
+    </metadata>
+    <text x="337" y="286" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="15" fill="#14284B">L_InfoNCE = −(1/2N) Σ (log p_I2T + log p_T2I)</text>
+  </g>
+
+  <g id="clip-points" data-pptx-bounds="56 344 562 174">
+    <rect x="56" y="344" width="562" height="174" rx="6" fill="#F4F6F9" />
+    <text font-size="20" fill="#1B2430" x="78" y="382">
+      <tspan>• <tspan fill="#14284B" font-weight="bold">Batch-wide softmax competition:</tspan> each positive pair</tspan>
+      </text><text font-size="20" fill="#1B2430" x="94" y="410"><tspan>competes against all N−1 in-batch negatives.</tspan>
+      </text><text font-size="20" fill="#1B2430" x="78" y="448"><tspan>• <tspan fill="#14284B" font-weight="bold">Dual-encoder trade-off:</tspan> fast cosine lookup, but</tspan>
+      </text><text font-size="20" fill="#1B2430" x="94" y="476"><tspan>sensitive to batch size and anisotropic cones.</tspan>
+    </text></g>
+
+  <g id="siglip-header" data-pptx-bounds="662 130 562 86">
+    <rect x="662" y="130" width="562" height="82" rx="6" fill="#F4F6F9" />
+    <rect x="662" y="130" width="562" height="4" fill="#0F766E" />
+    
+  <g transform="translate(682, 156) scale(1.16667)" fill="none" stroke="#0F766E" stroke-width="2">
+    <path d="M7 20l10 0" />
+    <path d="M6 6l6 -1l6 1" />
+    <path d="M12 3l0 17" />
+    <path d="M9 12l-3 -6l-3 6a3 3 0 0 0 6 0" />
+    <path d="M21 12l-3 -6l-3 6a3 3 0 0 0 6 0" />
+  </g>
+    <text x="722" y="168" font-family="Georgia, 'Times New Roman', serif" font-size="21" font-weight="bold" fill="#0F766E">SigLIP — Pairwise Sigmoid Loss</text>
+    <text x="722" y="196" font-size="15" fill="#526071">ViT-B/16 · decoupled binary loss per (image, text) pair</text>
+  </g>
+
+  <g id="formula-siglip" data-pptx-replace-with="formula" data-pptx-x="662" data-pptx-y="224" data-pptx-width="562" data-pptx-height="112" data-pptx-bounds="662 224 562 112">
+    <metadata type="application/json">
+      {"latex":"\\mathcal{L}_{\\text{SigLIP}} = -\\frac{1}{N^2}\\sum_{i=1}^{N}\\sum_{j=1}^{N}\\log\\frac{1}{1 + e^{-z_{ij}(t \\cdot s_{ij} + b)}}","display":"block","font_size":18,"color":"#0F766E","align":"center"}
+    </metadata>
+    <text x="943" y="286" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="15" fill="#0F766E">L_SigLIP = −(1/N²) Σ_i Σ_j log σ(z_ij(t·s_ij + b))</text>
+  </g>
+
+  <g id="siglip-points" data-pptx-bounds="662 344 562 174">
+    <rect x="662" y="344" width="562" height="174" rx="6" fill="#F4F6F9" />
+    <text font-size="20" fill="#1B2430" x="684" y="382">
+      <tspan>• <tspan fill="#0F766E" font-weight="bold">No global normalization:</tspan> z_ij ∈ {+1, −1} scores each</tspan>
+      </text><text font-size="20" fill="#1B2430" x="700" y="410"><tspan>pair independently with learnable scale t and bias b.</tspan>
+      </text><text font-size="20" fill="#1B2430" x="684" y="448"><tspan>• <tspan fill="#0F766E" font-weight="bold">Stronger zero-shot baseline:</tspan> +14.5% Mean R@1 over</tspan>
+      </text><text font-size="20" fill="#1B2430" x="700" y="476"><tspan>CLIP ViT-B/32 on our held-out COCO test split.</tspan>
+    </text></g>
+
+  <g id="shared-space-left" data-pptx-bounds="56 544 434 128">
+    <rect x="56" y="544" width="434" height="128" rx="6" fill="#14284B" />
+    <text x="78" y="582" font-size="14" font-weight="bold" fill="#93C5FD">SHARED UNIT HYPERSPHERE</text>
+    <text font-size="20" fill="#FFFFFF" x="78" y="616">
+      <tspan>L2-normalized cosine similarity</tspan>
+      </text><text font-size="20" fill="#FFFFFF" x="78" y="644"><tspan>enables zero-shot T2I &amp; I2T search.</tspan>
+    </text></g>
+
+  <g id="p02-flow-arrow" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="rightArrow" data-pptx-frame="504 586 60 34" data-pptx-av-adj1="val 45000" data-pptx-av-adj2="val 45000" fill="#0F766E" stroke="none">
+    <path d="M 504 595.35 L 548.7 595.35 L 548.7 586 L 564 603 L 548.7 620 L 548.7 610.65 L 504 610.65 Z" />
+  </g>
+
+  <g id="diagnostic-axes-right" data-pptx-bounds="580 544 644 128">
+    <rect x="580" y="544" width="644" height="128" rx="6" fill="#F4F6F9" stroke="#C83E3B" stroke-width="1.5" />
+    <text x="604" y="580" font-size="14" font-weight="bold" fill="#C83E3B">THREE STRUCTURAL FAILURE MODES WE DIAGNOSE</text>
+    <text font-size="20" fill="#1B2430" x="604" y="614">
+      <tspan><tspan font-weight="bold" fill="#14284B">1. Modality Gap</tspan> (cone separation)  ·  <tspan font-weight="bold" fill="#0F766E">2. Hubness</tspan> (skewed k-NN)</tspan>
+      </text><text font-size="20" fill="#1B2430" x="604" y="642"><tspan><tspan font-weight="bold" fill="#C83E3B">3. Compositional Blindness</tspan> (bag-of-words binding failures)</tspan>
+    </text></g>
+</svg>

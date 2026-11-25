@@ -1,0 +1,181 @@
+
+=== 2026-11-24T11:42:32.040Z NOTE id=9444ddeee345 ===
+Project initialized: profile=default; path=reports/ppt/cs5489_vlm_presentation_20261124
+
+=== 2026-11-24T11:42:32.187Z PYTHON run=28187149bcdd ===
+cwd: /Users/Link/Course/CS5489 Machine learning/coursework
+argv: ["/opt/homebrew/opt/python@3.12/bin/python3.12", "/Users/Link/.cc-switch/skills/ppt-master/scripts/project_manager.py", "import-sources", "reports/ppt/cs5489_vlm_presentation_20261124", "README.md", "reports/RESULTS_SUMMARY.md", "docs/REQUIREMENTS.md", "docs/EVALUATION.md"]
+stdout:
+  [OK] Imported sources into: reports/ppt/cs5489_vlm_presentation_20261124
+=== 2026-11-24T11:42:32.620Z END run=28187149bcdd elapsed_ms=433 output_lines=11 retained=1 omitted=10 ===
+
+=== 2026-11-24T11:42:32.807Z PYTHON run=56867214cea7 ===
+cwd: /Users/Link/Course/CS5489 Machine learning/coursework
+argv: ["/opt/homebrew/opt/python@3.12/bin/python3.12", "/Users/Link/.cc-switch/skills/ppt-master/scripts/analyze_images.py", "reports/ppt/cs5489_vlm_presentation_20261124/images"]
+stdout:
+  [REPORT] Image analysis CSV: /Users/Link/Course/CS5489 Machine learning/coursework/reports/ppt/cs5489_vlm_presentation_20261124/analysis/image_analysis.csv
+=== 2026-11-24T11:42:33.009Z END run=56867214cea7 elapsed_ms=202 output_lines=29 retained=1 omitted=28 ===
+
+=== 2026-11-24T11:52:32.006Z PYTHON run=48335a0360d3 ===
+cwd: /Users/Link/Course/CS5489 Machine learning/coursework
+argv: ["/opt/homebrew/opt/python@3.12/bin/python3.12", "/Users/Link/.cc-switch/skills/ppt-master/scripts/icon_sync.py", "reports/ppt/cs5489_vlm_presentation_20261124", "tabler-outline/photo-search", "tabler-outline/scale", "tabler-outline/shield-check", "tabler-outline/chart-dots", "tabler-outline/adjustments", "tabler-outline/chart-bar", "tabler-outline/cpu", "tabler-outline/alert-triangle", "tabler-outline/circle-check"]
+stderr:
+  [OK] 9 icon(s) in reports/ppt/cs5489_vlm_presentation_20261124/icons:
+       + tabler-outline/photo-search
+       + tabler-outline/scale
+       + tabler-outline/shield-check
+       + tabler-outline/chart-dots
+       + tabler-outline/adjustments
+       + tabler-outline/chart-bar
+       + tabler-outline/cpu
+       + tabler-outline/alert-triangle
+stderr-tail:
+       + tabler-outline/circle-check
+=== 2026-11-24T11:52:32.015Z END run=48335a0360d3 elapsed_ms=8 output_lines=10 retained=10 omitted=0 ===
+
+=== 2026-11-24T11:53:03.043Z PYTHON run=da2d078b3a1c ===
+cwd: /Users/Link/Course/CS5489 Machine learning/coursework
+argv: ["/opt/homebrew/opt/python@3.12/bin/python3.12", "/Users/Link/.cc-switch/skills/ppt-master/scripts/project_manager.py", "validate", "reports/ppt/cs5489_vlm_presentation_20261124"]
+stdout:
+  [WARN]
+  [OK] Project structure is valid, with warnings.
+=== 2026-11-24T11:53:03.588Z END run=da2d078b3a1c elapsed_ms=544 output_lines=5 retained=2 omitted=3 ===
+
+=== 2026-11-24T11:53:03.781Z PYTHON run=d862023ba76b ===
+cwd: /Users/Link/Course/CS5489 Machine learning/coursework
+argv: ["/opt/homebrew/opt/python@3.12/bin/python3.12", "/Users/Link/.cc-switch/skills/ppt-master/scripts/text_measure.py", "calibrate", "reports/ppt/cs5489_vlm_presentation_20261124", "--outline"]
+=== 2026-11-24T11:53:04.067Z END run=d862023ba76b elapsed_ms=286 output_lines=15 retained=0 omitted=15 ===
+
+=== 2026-11-24T11:56:17.421Z PYTHON run=7d19df123b00 ===
+cwd: /Users/Link/Course/CS5489 Machine learning/coursework
+argv: ["/opt/homebrew/opt/python@3.12/bin/python3.12", "/Users/Link/.cc-switch/skills/ppt-master/scripts/svg_quality_checker.py", "reports/ppt/cs5489_vlm_presentation_20261124", "--canonical-authoring", "--stage", "early", "--json"]
+stdout:
+  [OK] 01_cover.svg - Passed
+  [ERROR] 02_contrastive_principles.svg - Failed
+     viewBox: 0 0 1280 720
+     [ERROR] <text> (x=116, y=168; text='CLIP (ViT-B/32 & RN5…') exceeds <g id="clip-header"> data-pptx-bounds on the horizontal axis: content (116.0, 150.2)-(756.7, 175.3), container (56.0, 130.0)-(618.0, 216.0), overflow horizontal 24.7%, vertical 0.0% (error above 5%); expand the root module bounds into available non-overlapping space; otherwise reflow the text; ≈17.8 px per mixed char at 21px incl. headroom; ≈31 chars fit in 562 px
+     [ERROR] <text> (x=722, y=168; text='SigLIP (ViT-B/16) — …') exceeds <g id="siglip-header"> data-pptx-bounds on the horizontal axis: content (722.0, 150.2)-(1282.3, 175.3), container (662.0, 130.0)-(1224.0, 216.0), overflow horizontal 10.4%, vertical 0.0% (error above 5%); expand the root module bounds into available non-overlapping space; otherwise reflow the text; ≈15.6 px per mixed char at 21px incl. headroom; ≈36 chars fit in 562 px
+     [WARN] Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (4 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): header:font-weight None -> 'bold'; text[7]:font-weight 'bold' -> None; text[8]:font-weight 'bold' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+     [WARN] <text> (x=337, y=286; text='L_InfoNCE = -(1/2N) …') exceeds <g id="formula-clip"> data-pptx-bounds on the horizontal axis: content (51.1, 272.4)-(622.9, 291.6), container (56.0, 224.0)-(618.0, 336.0), overflow horizontal 0.9%, vertical 0.0% (error above 5%); expand the root module bounds into available non-overlapping space; otherwise reflow the text; ≈11.2 px per mixed char at 16px incl. headroom; ≈50 chars fit in 562 px
+     [WARN] <text> (x=943, y=286; text='L_SigLIP = -(1/N²) Σ…') exceeds <g id="formula-siglip"> data-pptx-bounds on the horizontal axis: content (634.1, 272.4)-(1251.9, 291.6), container (662.0, 224.0)-(1224.0, 336.0), overflow horizontal 5.0%, vertical 0.0% (error above 5%); expand the root module bounds into available non-overlapping space; otherwise reflow the text; ≈11.9 px per mixed char at 16px incl. headroom; ≈47 chars fit in 562 px
+  [ERROR] 03_protocol_datasets.svg - Failed
+     viewBox: 0 0 1280 720
+     [ERROR] <text> (x=80, y=340; text='Official COCO val201…') exceeds <g id="coco-splits-card"> data-pptx-bounds on the horizontal axis: content (80.0, 321.3)-(815.6, 347.7), container (56.0, 300.0)-(744.0, 670.0), overflow horizontal 10.4%, vertical 0.0% (error above 5%); expand the root module bounds into available non-overlapping space; otherwise reflow the text; ≈15.7 px per Latin char at 22px incl. headroom; ≈43 chars fit in 688 px
+     [WARN] Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (4 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): header:font-weight None -> 'bold'; text[6]:font-weight 'bold' -> None; text[7]:font-weight 'bold' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+  [ERROR] 04_modality_gap.svg - Failed
+     viewBox: 0 0 1280 720
+     [ERROR] <text> (x=474, y=608; text='T2I +1.62% (p=0.022)…') exceeds <g id="gap-card-2"> data-pptx-bounds on the horizontal axis: content (474.0, 591.0)-(849.8, 641.6), container (454.0, 534.0)-(826.0, 680.0), overflow horizontal 6.4%, vertical 0.0% (error above 5%); expand the root module bounds into available non-overlapping space; otherwise reflow the text; ≈8.0 px per Latin char at 16px incl. headroom; ≈46 chars fit in 372 px
+     [WARN] Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (4 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): header:font-weight None -> 'bold'; text[6]:font-weight 'bold' -> None; text[7]:font-weight 'bold' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+     [WARN] <text> (x=872, y=608; text='Sports 49.2% vs. Foo…') exceeds <g id="gap-card-3"> data-pptx-bounds on the horizontal axis: content (872.0, 591.0)-(1237.5, 641.6), container (852.0, 534.0)-(1224.0, 680.0), overflow horizontal 3.6%, vertical 0.0% (error above 5%); expand the root module bounds into available non-overlapping space; otherwise reflow the text; ≈11.8 px per mixed char at 20px incl. headroom; ≈31 chars fit in 372 px
+  [WARN] 05_hubness_dimred.svg - Passed (with warnings)
+     viewBox: 0 0 1280 720
+     [WARN] Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (4 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): header:font-weight None -> 'bold'; text[6]:font-weight 'bold' -> None; text[7]:font-weight 'bold' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+     [WARN] <text> (x=56, y=92; text='Dual-Softmax Breaks …') exceeds <g id="header"> data-pptx-bounds on the horizontal axis: content (56.0, 64.8)-(1261.5, 103.2), container (56.0, 24.0)-(1224.0, 106.0), overflow horizontal 3.2%, vertical 0.0% (error above 5%); expand the root module bounds into available non-overlapping space; otherwise reflow the text; ≈24.1 px per Latin char at 32px incl. headroom; ≈48 chars fit in 1168 px
+     [WARN] <text> (x=872, y=604; text='256d: Naive PCA 40.1…') exceeds <g id="hub-card-3"> data-pptx-bounds on the horizontal axis: content (872.0, 587.0)-(1236.4, 659.2), container (852.0, 530.0)-(1224.0, 682.0), overflow horizontal 3.3%, vertical 0.0% (error above 5%); expand the root module bounds into available non-overlapping space; otherwise reflow the text; ≈13.0 px per Latin char at 20px incl. headroom; ≈28 chars fit in 372 px
+  [SUMMARY] Check Summary
+  Total files: 5
+    [OK] Fully passed: 1 (20%)
+    [WARN] With warnings: 1 (20%)
+    [ERROR] With errors: 3 (60%)
+  Provenance categories:
+    blocking: 4          hard findings; gate also requires exit 0
+    introduced: 9        advisory; new or changed
+    inherited: 0         informational; prototype-identical
+    source-import: 0     informational; source-conversion loss
+  [CARRIERS] Actual-use receipt (informational; not a quota)
+    Pages: 5 | text: 83 | images: 2 | icons: 6
+    Geometry: SVG elements 52 | native presets 8 | page-frame elements 17 | marker uses 0
+  [REPORT] JSON quality report exported: reports/ppt/cs5489_vlm_presentation_20261124/validation/svg_quality_early_report.json
+=== 2026-11-24T11:56:18.576Z END run=7d19df123b00 elapsed_ms=1154 output_lines=68 retained=36 omitted=32 ===
+
+=== 2026-11-24T11:57:41.894Z PYTHON run=492cee0b6658 ===
+cwd: /Users/Link/Course/CS5489 Machine learning/coursework
+argv: ["/opt/homebrew/opt/python@3.12/bin/python3.12", "/Users/Link/.cc-switch/skills/ppt-master/scripts/svg_quality_checker.py", "reports/ppt/cs5489_vlm_presentation_20261124", "--canonical-authoring", "--stage", "early", "--json"]
+stdout:
+  [OK] 01_cover.svg - Passed
+  [SUMMARY] Check Summary
+  Total files: 5
+    [OK] Fully passed: 5 (100%)
+    [WARN] With warnings: 0 (0%)
+    [ERROR] With errors: 0 (0%)
+  Provenance categories:
+    blocking: 0          hard findings; gate also requires exit 0
+    introduced: 0        advisory; new or changed
+    inherited: 0         informational; prototype-identical
+    source-import: 0     informational; source-conversion loss
+  [CARRIERS] Actual-use receipt (informational; not a quota)
+    Pages: 5 | text: 83 | images: 2 | icons: 6
+    Geometry: SVG elements 52 | native presets 8 | page-frame elements 17 | marker uses 0
+  [REPORT] JSON quality report exported: reports/ppt/cs5489_vlm_presentation_20261124/validation/svg_quality_early_report.json
+=== 2026-11-24T11:57:43.160Z END run=492cee0b6658 elapsed_ms=1265 output_lines=47 retained=15 omitted=32 ===
+
+=== 2026-11-24T11:59:11.977Z PYTHON run=c900cc3673bb ===
+cwd: /Users/Link/Course/CS5489 Machine learning/coursework
+argv: ["/opt/homebrew/opt/python@3.12/bin/python3.12", "/Users/Link/.cc-switch/skills/ppt-master/scripts/svg_quality_checker.py", "reports/ppt/cs5489_vlm_presentation_20261124", "--canonical-authoring", "--stage", "final", "--json"]
+stdout:
+  [OK] 01_cover.svg - Passed
+  [WARN] 08_winoground_limits.svg - Passed (with warnings)
+     [WARN] Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (2 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): tspan[34]:fill '#1B2430' -> None; tspan[34]:font-size '17' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+  [SUMMARY] Check Summary
+  Total files: 9
+    [OK] Fully passed: 8 (88%)
+    [WARN] With warnings: 1 (11%)
+    [ERROR] With errors: 0 (0%)
+  Provenance categories:
+    blocking: 0          hard findings; gate also requires exit 0
+    introduced: 1        advisory; new or changed
+    inherited: 0         informational; prototype-identical
+    source-import: 0     informational; source-conversion loss
+  [CARRIERS] Actual-use receipt (informational; not a quota)
+    Pages: 9 | text: 123 | images: 5 | icons: 12
+    Geometry: SVG elements 87 | native presets 11 | page-frame elements 29 | marker uses 0
+  [REPORT] JSON quality report exported: reports/ppt/cs5489_vlm_presentation_20261124/validation/svg_quality_report.json
+=== 2026-11-24T11:59:13.384Z END run=c900cc3673bb elapsed_ms=1407 output_lines=64 retained=17 omitted=47 ===
+
+=== 2026-11-24T12:00:08.900Z PYTHON run=c0c79306a865 ===
+cwd: /Users/Link/Course/CS5489 Machine learning/coursework
+argv: ["/opt/homebrew/opt/python@3.12/bin/python3.12", "/Users/Link/.cc-switch/skills/ppt-master/scripts/total_md_split.py", "reports/ppt/cs5489_vlm_presentation_20261124"]
+stdout:
+  [OK] SVG files and notes have one-to-one correspondence
+  [Done] Successfully generated 9/9 file(s)
+  [Done] Notes splitting complete
+=== 2026-11-24T12:00:08.910Z END run=c0c79306a865 elapsed_ms=10 output_lines=18 retained=3 omitted=15 ===
+
+=== 2026-11-24T12:00:14.904Z PYTHON run=2cd81c4168a4 ===
+cwd: /Users/Link/Course/CS5489 Machine learning/coursework
+argv: ["/opt/homebrew/opt/python@3.12/bin/python3.12", "/Users/Link/.cc-switch/skills/ppt-master/scripts/finalize_svg.py", "reports/ppt/cs5489_vlm_presentation_20261124"]
+stdout:
+  [OK] 05_hubness_dimred.svg (1 icons)
+  [OK] Done!
+=== 2026-11-24T12:00:17.460Z END run=2cd81c4168a4 elapsed_ms=2556 output_lines=21 retained=2 omitted=19 ===
+
+=== 2026-11-24T12:00:37.791Z PYTHON run=3dc41ab395a0 ===
+cwd: /Users/Link/Course/CS5489 Machine learning/coursework
+argv: ["/opt/homebrew/opt/python@3.12/bin/python3.12", "/Users/Link/.cc-switch/skills/ppt-master/scripts/svg_to_pptx.py", "reports/ppt/cs5489_vlm_presentation_20261124"]
+stdout:
+  [Done] Saved: reports/ppt/cs5489_vlm_presentation_20261124/exports/cs5489_vlm_presentation_20261124_200038.pptx
+    [POSTFLIGHT] status=passed-with-warnings quality_gate=passed slides=9 warning_categories=1
+    [POSTFLIGHT][WARNING] quality_introduced_warnings=1
+    [PPTX] reports/ppt/cs5489_vlm_presentation_20261124/exports/cs5489_vlm_presentation_20261124_200038.pptx
+    [REPORT] reports/ppt/cs5489_vlm_presentation_20261124/validation/cs5489_vlm_presentation_20261124_200038.report.json
+=== 2026-11-24T12:00:39.912Z END run=3dc41ab395a0 elapsed_ms=2120 output_lines=59 retained=5 omitted=54 ===
+
+=== 2026-11-24T12:01:29.714Z PYTHON run=f3a81498b9d7 ===
+cwd: /Users/Link/Course/CS5489 Machine learning/coursework
+argv: ["/opt/homebrew/opt/python@3.12/bin/python3.12", "/Users/Link/.cc-switch/skills/ppt-master/scripts/total_md_split.py", "reports/ppt/cs5489_vlm_presentation_20261124"]
+stdout:
+  [OK] SVG files and notes have one-to-one correspondence
+  [Done] Successfully generated 9/9 file(s)
+  [Done] Notes splitting complete
+=== 2026-11-24T12:01:29.724Z END run=f3a81498b9d7 elapsed_ms=9 output_lines=18 retained=3 omitted=15 ===
+
+=== 2026-11-24T12:01:48.967Z PYTHON run=30861c0f311f ===
+cwd: /Users/Link/Course/CS5489 Machine learning/coursework
+argv: ["/opt/homebrew/opt/python@3.12/bin/python3.12", "/Users/Link/.cc-switch/skills/ppt-master/scripts/svg_to_pptx.py", "reports/ppt/cs5489_vlm_presentation_20261124"]
+stdout:
+  [Done] Saved: reports/ppt/cs5489_vlm_presentation_20261124/exports/cs5489_vlm_presentation_20261124_200149.pptx
+    [POSTFLIGHT] status=passed-with-warnings quality_gate=passed slides=9 warning_categories=1
+    [POSTFLIGHT][WARNING] quality_introduced_warnings=1
+    [PPTX] reports/ppt/cs5489_vlm_presentation_20261124/exports/cs5489_vlm_presentation_20261124_200149.pptx
+    [REPORT] reports/ppt/cs5489_vlm_presentation_20261124/validation/cs5489_vlm_presentation_20261124_200149.report.json
+=== 2026-11-24T12:01:50.888Z END run=30861c0f311f elapsed_ms=1920 output_lines=59 retained=5 omitted=54 ===

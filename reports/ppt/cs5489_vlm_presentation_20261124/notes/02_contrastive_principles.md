@@ -1,0 +1,3 @@
+[Speaker 1: Benyi Chen | 0:25–0:55]
+
+First, how do CLIP and SigLIP shape their shared hypersphere? CLIP minimizes symmetric InfoNCE across an N-by-N batch matrix, forcing every positive pair to compete globally via softmax. SigLIP replaces that with decoupled pairwise sigmoid loss using learnable temperature and bias, delivering a 14.5-point stronger zero-shot baseline on our COCO test split. Cosine search makes both fast retrievers, yet leaves three failure modes exposed: Modality Gap, Hubness, and compositional blindness.

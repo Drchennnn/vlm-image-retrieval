@@ -1,0 +1,3 @@
+[Speaker 2: Muyao Yan | 2:30–3:05]
+
+On our held-out 1,000-image COCO test set, Dual-Softmax yields universal, significant gains across all backbones under 1,000 paired bootstraps at p below 0.001. CLIP ViT-B/32 jumps 8.14 points to 68.86% Mean Recall at 1; CLIP RN50 climbs 8.39 points to 68.24%; and SigLIP ViT-B/16 gains 5.23 points to 80.44%, with 89.40% image-to-text Recall at 1. Importantly, we verify a null result: prepending "a photo of" gives no significant lift over raw captions on test. Next, Jianheng covers Phase 2.

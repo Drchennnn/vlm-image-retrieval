@@ -1,0 +1,3 @@
+[Speaker 1: Benyi Chen | 0:00–0:25]
+
+Hello everyone, we are Group X — Benyi Chen, Muyao Yan, and Jianheng Qiao — presenting our CS5489 project on cross-modal retrieval and contrastive VLM diagnostics. Pretrained dual encoders reach 80.44% Mean Recall at 1 on COCO with zero-training reranking, yet still trail random chance on Winoground. I will cover objectives and protocol, Muyao will present geometry and reranking, and Jianheng will cover adaptation and compositional limits.

@@ -1,0 +1,3 @@
+[Speaker 1: Benyi Chen | 0:55–1:30]
+
+To prevent leakage, we enforce a strict four-stage protocol. Using seed 5489 with SHA-256 locked manifests, we split COCO val2017 into disjoint images: 3,000 train for Phase 2 only, 1,000 dev for five-fold image-grouped cross-validation and all feature fitting, and 1,000 held-out test images. Every PCA basis, aligner, hyperparameter, and checkpoint is frozen on dev before a single evaluation on test and evaluation-only 400-group Winoground, verified by 1,000 paired bootstraps and 17 passing unit tests. Over to Muyao.

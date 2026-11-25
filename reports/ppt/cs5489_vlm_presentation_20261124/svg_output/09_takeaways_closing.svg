@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" data-pptx-page-role="ending" font-family="'Segoe UI', Arial, Helvetica, sans-serif">
+  <defs>
+    <linearGradient id="closingBanner" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#14284B"/>
+      <stop offset="100%" stop-color="#224473"/>
+    </linearGradient>
+  </defs>
+
+  <rect id="bg-canvas" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#FFFFFF"/>
+  <rect id="deco-top-bar" data-pptx-role="decoration" x="0" y="0" width="1280" height="6" fill="#14284B"/>
+  <line id="deco-header-rule" data-pptx-role="decoration" x1="56" y1="112" x2="1224" y2="112" stroke="#D5DCE4" stroke-width="1"/>
+
+  <g id="header" data-pptx-bounds="56 24 1168 82" font-weight="bold">
+    <text x="56" y="46" font-size="14" fill="#14284B" letter-spacing="1">PART 3 · SYNTHESIS, LIMITATIONS &amp; REPRODUCIBILITY · JIANHENG QIAO</text>
+    <text x="1224" y="46" text-anchor="end" font-size="14" fill="#526071">09 / 09</text>
+    <text x="56" y="92" font-family="Georgia, 'Times New Roman', serif" font-size="32" fill="#14284B">Three ML Takeaways &amp; Reproducible Pipeline</text>
+  </g>
+
+  <g id="takeaway-1" data-pptx-bounds="56 144 368 400">
+    <g id="p09-takeaway-bg-1" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="snip1Rect" data-pptx-frame="56 148 368 392" data-pptx-av-adj="val 8000" fill="#F4F6F9" stroke="#D5DCE4" stroke-width="1.2">
+      <path d="M 56 148 L 394.56 148 L 424 177.44 L 424 540 L 56 540 Z"/>
+    </g>
+    <rect x="56" y="148" width="338" height="5" fill="#0F766E"/>
+    <use data-icon="tabler-outline/adjustments" x="80" y="176" width="28" height="28" fill="#0F766E" stroke-width="2"/>
+    <text x="118" y="197" font-size="14" font-weight="bold" fill="#0F766E">01 · FIX GEOMETRY FIRST</text>
+    <text x="80" y="242" font-family="Georgia, 'Times New Roman', serif" font-size="22" font-weight="bold" fill="#14284B">Zero-Training Reranking</text>
+    <text x="80" y="290" font-size="19" fill="#1B2430">
+      <tspan x="80" dy="0">• Dual-Softmax cuts hubs</tspan>
+      <tspan x="94" dy="26"><tspan font-weight="bold" fill="#0F766E">407 → 110</tspan> with zero training.</tspan>
+      <tspan x="80" dy="38">• Universal <tspan font-weight="bold" fill="#0F766E">+5.2%–8.4%</tspan> lift</tspan>
+      <tspan x="94" dy="26">across models (SigLIP <tspan font-weight="bold">80.44%</tspan>).</tspan>
+      <tspan x="80" dy="38">• Modality centering rescues</tspan>
+      <tspan x="94" dy="26">low-dim PCA (64d / 32d).</tspan>
+    </text>
+  </g>
+
+  <g id="takeaway-2" data-pptx-bounds="456 144 368 400">
+    <g id="p09-takeaway-bg-2" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="snip1Rect" data-pptx-frame="456 148 368 392" data-pptx-av-adj="val 8000" fill="#F4F6F9" stroke="#D5DCE4" stroke-width="1.2">
+      <path d="M 456 148 L 794.56 148 L 824 177.44 L 824 540 L 456 540 Z"/>
+    </g>
+    <rect x="456" y="148" width="338" height="5" fill="#C83E3B"/>
+    <use data-icon="tabler-outline/alert-triangle" x="480" y="176" width="28" height="28" fill="#C83E3B" stroke-width="2"/>
+    <text x="518" y="197" font-size="14" font-weight="bold" fill="#C83E3B">02 · ARCHITECTURAL CEILING</text>
+    <text x="480" y="242" font-family="Georgia, 'Times New Roman', serif" font-size="22" font-weight="bold" fill="#14284B">Dual-Encoder Limits</text>
+    <text x="480" y="290" font-size="19" fill="#1B2430">
+      <tspan x="480" dy="0">• NegCLIP-lite (4.51% params)</tspan>
+      <tspan x="494" dy="26">adds <tspan font-weight="bold" fill="#0F766E">+22.4%</tspan> hard-neg acc.</tspan>
+      <tspan x="480" dy="38">• Yet OOD Winoground stays</tspan>
+      <tspan x="494" dy="26"><tspan font-weight="bold" fill="#C83E3B">7.25%–10.25%</tspan> (&lt; 16.67%).</tspan>
+      <tspan x="480" dy="38">• Next step: cross-attention</tspan>
+      <tspan x="494" dy="26">VLM rerankers for binding.</tspan>
+    </text>
+  </g>
+
+  <g id="takeaway-3" data-pptx-bounds="856 144 368 400">
+    <g id="p09-takeaway-bg-3" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="snip1Rect" data-pptx-frame="856 148 368 392" data-pptx-av-adj="val 8000" fill="#F4F6F9" stroke="#D5DCE4" stroke-width="1.2">
+      <path d="M 856 148 L 1194.56 148 L 1224 177.44 L 1224 540 L 856 540 Z"/>
+    </g>
+    <rect x="856" y="148" width="338" height="5" fill="#14284B"/>
+    <use data-icon="tabler-outline/circle-check" x="880" y="176" width="28" height="28" fill="#14284B" stroke-width="2"/>
+    <text x="918" y="197" font-size="14" font-weight="bold" fill="#14284B">03 · VERIFIED RIGOR</text>
+    <text x="880" y="242" font-family="Georgia, 'Times New Roman', serif" font-size="22" font-weight="bold" fill="#14284B">Full Reproducibility</text>
+    <text x="880" y="290" font-size="19" fill="#1B2430">
+      <tspan x="880" dy="0">• SHA-256 locked splits and</tspan>
+      <tspan x="894" dy="26">frozen dev-only configs.</tspan>
+      <tspan x="880" dy="38">• <tspan font-weight="bold" fill="#14284B">1,000×</tspan> paired bootstrap CIs</tspan>
+      <tspan x="894" dy="26">and <tspan font-weight="bold" fill="#0F766E">17 / 17</tspan> unit tests pass.</tspan>
+      <tspan x="880" dy="38">• One-command CLI repro</tspan>
+      <tspan x="894" dy="26">in packaged code archive.</tspan>
+    </text>
+  </g>
+
+  <g id="closing-banner" data-pptx-bounds="56 568 1168 108">
+    <rect x="56" y="568" width="1168" height="108" rx="6" fill="url(#closingBanner)"/>
+    <text x="92" y="614" font-family="Georgia, 'Times New Roman', serif" font-size="26" font-weight="bold" fill="#FFFFFF">Thank You — Questions &amp; Discussion</text>
+    <text x="92" y="648" font-size="16" fill="#CBD5E1">Group X  ·  Benyi Chen  ·  Muyao Yan  ·  Jianheng Qiao  ·  CS5489 Machine Learning (CityU HK)</text>
+    <text x="1188" y="630" text-anchor="end" font-family="Consolas, 'Courier New', monospace" font-size="15" fill="#99F6E4">github.com/Drchennnn/vlm-image-retrieval</text>
+  </g>
+</svg>

@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" data-pptx-page-role="content" font-family="'Segoe UI', Arial, Helvetica, sans-serif">
+  <rect id="bg-canvas" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#FFFFFF"/>
+  <rect id="deco-top-bar" data-pptx-role="decoration" x="0" y="0" width="1280" height="6" fill="#14284B"/>
+  <line id="deco-header-rule" data-pptx-role="decoration" x1="56" y1="112" x2="1224" y2="112" stroke="#D5DCE4" stroke-width="1"/>
+
+  <g id="header" data-pptx-bounds="56 24 1168 82" font-weight="bold">
+    <text x="56" y="46" font-size="14" fill="#14284B" letter-spacing="1">PART 1 · EXPERIMENTAL PROTOCOL &amp; DATASETS · BENYI CHEN</text>
+    <text x="1224" y="46" text-anchor="end" font-size="14" fill="#526071">03 / 09</text>
+    <text x="56" y="92" font-family="Georgia, 'Times New Roman', serif" font-size="32" fill="#14284B">Anti-Leakage Protocol: Dev-Only Fitting &amp; One-Shot Test</text>
+  </g>
+
+  <g id="pipeline-step-1" data-pptx-bounds="56 134 288 134">
+    <g id="p03-stage-1" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="homePlate" data-pptx-frame="56 136 286 128" data-pptx-av-adj="val 18000" fill="#14284B" stroke="none">
+      <path d="M 56 136 L 318.96 136 L 342 200 L 318.96 264 L 56 264 Z"/>
+    </g>
+    <text x="76" y="174" font-size="14" font-weight="bold" fill="#93C5FD">STAGE 01</text>
+    <text x="76" y="206" font-family="Georgia, 'Times New Roman', serif" font-size="21" font-weight="bold" fill="#FFFFFF">Locked Splits</text>
+    <text x="76" y="236" font-size="15" fill="#E2E8F0">PCG64(5489) · SHA-256</text>
+  </g>
+
+  <g id="pipeline-step-2" data-pptx-bounds="350 134 292 134">
+    <g id="p03-stage-2" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="chevron" data-pptx-frame="350 136 290 128" data-pptx-av-adj="val 18000" fill="#224473" stroke="none">
+      <path d="M 350 136 L 616.96 136 L 640 200 L 616.96 264 L 350 264 L 373.04 200 Z"/>
+    </g>
+    <text x="386" y="174" font-size="14" font-weight="bold" fill="#BFDBFE">STAGE 02</text>
+    <text x="386" y="206" font-family="Georgia, 'Times New Roman', serif" font-size="21" font-weight="bold" fill="#FFFFFF">Dev-Only 5-Fold CV</text>
+    <text x="386" y="236" font-size="15" fill="#E2E8F0">PCA, ZCA, CSLS, τ fit on dev</text>
+  </g>
+
+  <g id="pipeline-step-3" data-pptx-bounds="648 134 292 134">
+    <g id="p03-stage-3" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="chevron" data-pptx-frame="648 136 290 128" data-pptx-av-adj="val 18000" fill="#0F766E" stroke="none">
+      <path d="M 648 136 L 914.96 136 L 938 200 L 914.96 264 L 648 264 L 671.04 200 Z"/>
+    </g>
+    <text x="684" y="174" font-size="14" font-weight="bold" fill="#99F6E4">STAGE 03</text>
+    <text x="684" y="206" font-family="Georgia, 'Times New Roman', serif" font-size="21" font-weight="bold" fill="#FFFFFF">Freeze Configs</text>
+    <text x="684" y="236" font-size="15" fill="#F0FDFA">frozen_all.json locked</text>
+  </g>
+
+  <g id="pipeline-step-4" data-pptx-bounds="946 134 278 134">
+    <g id="p03-stage-4" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="chevron" data-pptx-frame="946 136 278 128" data-pptx-av-adj="val 18000" fill="#C83E3B" stroke="none">
+      <path d="M 946 136 L 1200.96 136 L 1224 200 L 1200.96 264 L 946 264 L 969.04 200 Z"/>
+    </g>
+    <text x="982" y="174" font-size="14" font-weight="bold" fill="#FECACA">STAGE 04</text>
+    <text x="982" y="206" font-family="Georgia, 'Times New Roman', serif" font-size="21" font-weight="bold" fill="#FFFFFF">One-Shot Test</text>
+    <text x="982" y="236" font-size="15" fill="#FEF2F2">1,000× paired bootstrap</text>
+  </g>
+
+  <g id="coco-splits-card" data-pptx-bounds="56 300 688 370">
+    <rect x="56" y="300" width="688" height="370" rx="6" fill="#F4F6F9" stroke="#D5DCE4" stroke-width="1"/>
+    <rect x="56" y="300" width="688" height="4" fill="#14284B"/>
+    <text x="80" y="340" font-family="Georgia, 'Times New Roman', serif" font-size="21" font-weight="bold" fill="#14284B">COCO val2017 Partition (5,000 Images)</text>
+    <text x="80" y="366" font-size="14" fill="#526071">Disjoint image IDs · 0 duplicates · explicitly separated from Karpathy 5K test</text>
+    <line x1="80" y1="384" x2="720" y2="384" stroke="#D5DCE4" stroke-width="1"/>
+
+    <rect x="80" y="402" width="124" height="62" rx="4" fill="#14284B"/>
+    <text x="142" y="430" text-anchor="middle" font-size="20" font-weight="bold" fill="#FFFFFF">3,000</text>
+    <text x="142" y="452" text-anchor="middle" font-size="13" fill="#CBD5E1">train imgs</text>
+    <text x="224" y="428" font-size="20" font-weight="bold" fill="#1B2430">Train Split (15,007 captions)</text>
+    <text x="224" y="454" font-size="16" fill="#526071">Used exclusively for Phase 2 NegCLIP-lite adaptation</text>
+
+    <rect x="80" y="484" width="124" height="62" rx="4" fill="#0F766E"/>
+    <text x="142" y="512" text-anchor="middle" font-size="20" font-weight="bold" fill="#FFFFFF">1,000</text>
+    <text x="142" y="534" text-anchor="middle" font-size="13" fill="#CCFBF1">dev imgs</text>
+    <text x="224" y="510" font-size="20" font-weight="bold" fill="#1B2430">Dev Split (5,005 captions)</text>
+    <text x="224" y="536" font-size="16" fill="#526071">5-fold image-grouped CV, ZCA/PCA/K-Means fit &amp; model pick</text>
+
+    <rect x="80" y="566" width="124" height="62" rx="4" fill="#C83E3B"/>
+    <text x="142" y="594" text-anchor="middle" font-size="20" font-weight="bold" fill="#FFFFFF">1,000</text>
+    <text x="142" y="616" text-anchor="middle" font-size="13" fill="#FEE2E2">test imgs</text>
+    <text x="224" y="592" font-size="20" font-weight="bold" fill="#1B2430">Held-Out Test Split (5,002 captions)</text>
+    <text x="224" y="618" font-size="16" fill="#526071">Touched once after freeze · 1,000× image-grouped bootstrap</text>
+  </g>
+
+  <g id="winoground-rigor-card" data-pptx-bounds="768 300 456 370">
+    <rect x="768" y="300" width="456" height="370" rx="6" fill="#FFFFFF" stroke="#14284B" stroke-width="1.5"/>
+    <use data-icon="tabler-outline/shield-check" x="792" y="324" width="28" height="28" fill="#0F766E" stroke-width="2"/>
+    <text x="830" y="346" font-family="Georgia, 'Times New Roman', serif" font-size="22" font-weight="bold" fill="#14284B">Winoground &amp; Verification</text>
+    <line x1="792" y1="368" x2="1200" y2="368" stroke="#D5DCE4" stroke-width="1"/>
+
+    <text x="792" y="406" font-size="20" fill="#1B2430">
+      <tspan x="792" dy="0"><tspan font-weight="bold" fill="#C83E3B">400-Group Winoground</tspan> (800 imgs)</tspan>
+      <tspan x="792" dy="28" font-size="16" fill="#526071">Strict evaluation-only stress test; exact 2×2</tspan>
+      <tspan x="792" dy="22" font-size="16" fill="#526071">strict-inequality Text / Image / Group scoring.</tspan>
+    </text>
+
+    <line x1="792" y1="484" x2="1200" y2="484" stroke="#D5DCE4" stroke-width="1"/>
+
+    <text x="792" y="520" font-size="20" fill="#1B2430">
+      <tspan x="792" dy="0"><tspan font-weight="bold" fill="#0F766E">17 / 17 Synthetic Unit Tests</tspan></tspan>
+      <tspan x="792" dy="28" font-size="16" fill="#526071">Verifies multi-positive recall, zero split overlap,</tspan>
+      <tspan x="792" dy="22" font-size="16" fill="#526071">24-permutation random baseline (16.67%),</tspan>
+      <tspan x="792" dy="22" font-size="16" fill="#526071">dev-only fitting, and exact SHA-256 manifests.</tspan>
+    </text>
+  </g>
+</svg>

@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" data-pptx-page-role="cover" font-family="'Segoe UI', Arial, Helvetica, sans-serif">
+  <defs>
+    <linearGradient id="accentRule" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#14284B"/>
+      <stop offset="65%" stop-color="#0F766E"/>
+      <stop offset="100%" stop-color="#C83E3B"/>
+    </linearGradient>
+    <linearGradient id="coverBar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#14284B"/>
+      <stop offset="100%" stop-color="#224473"/>
+    </linearGradient>
+  </defs>
+
+  <rect id="bg-canvas" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#FFFFFF"/>
+  <rect id="deco-left-pillar" data-pptx-role="decoration" x="0" y="0" width="20" height="720" fill="url(#coverBar)"/>
+  <line id="deco-top-rule" data-pptx-role="decoration" x1="56" y1="88" x2="1224" y2="88" stroke="#D5DCE4" stroke-width="1"/>
+  <line id="deco-bottom-rule" data-pptx-role="decoration" x1="56" y1="576" x2="1224" y2="576" stroke="#D5DCE4" stroke-width="1"/>
+
+  <g id="cover-eyebrow" data-pptx-bounds="56 40 1168 40">
+    <use data-icon="tabler-outline/photo-search" x="56" y="47" width="22" height="22" fill="#14284B" stroke-width="2"/>
+    <text x="88" y="65" font-size="15" font-weight="bold" fill="#14284B" letter-spacing="1.2">CS5489 MACHINE LEARNING · CITY UNIVERSITY OF HONG KONG</text>
+    <text x="1224" y="65" text-anchor="end" font-size="15" font-weight="bold" fill="#0F766E">GROUP X · 2026/27 SEM A</text>
+  </g>
+
+  <g id="cover-title-block" data-pptx-bounds="56 124 1168 258">
+    <text x="56" y="176" font-family="Georgia, 'Times New Roman', serif" font-size="44" font-weight="bold" fill="#14284B">Cross-Modal Image-Text Retrieval
+      <tspan x="56" dy="56">&amp; Contrastive VLM Diagnostics</tspan>
+    </text>
+    <rect x="56" y="254" width="220" height="4" fill="url(#accentRule)"/>
+    <text x="56" y="298" font-family="Georgia, 'Times New Roman', serif" font-size="21" fill="#526071">Modality Gap, Hubness Mitigation, Lightweight Adaptation &amp; Compositional Limits</text>
+    <text x="56" y="344" font-size="20" fill="#1B2430">
+      <tspan x="56" dy="0">Pretrained dual encoders reach <tspan fill="#0F766E" font-weight="bold">80.44% Mean R@1</tspan> on COCO with Dual-Softmax, yet remain</tspan>
+      <tspan x="56" dy="28"><tspan fill="#C83E3B" font-weight="bold">below random chance (7.25%–10.25% vs. 16.67%)</tspan> on 400-group Winoground.</tspan>
+    </text>
+  </g>
+
+  <g id="cover-pillar-1" data-pptx-bounds="56 408 368 136">
+    <g id="p01-pillar-bg-1" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="snip1Rect" data-pptx-frame="56 412 368 128" data-pptx-av-adj="val 11000" fill="#F4F6F9" stroke="#D5DCE4" stroke-width="1.2">
+      <path d="M 56 412 L 409.92 412 L 424 426.08 L 424 540 L 56 540 Z"/>
+    </g>
+    <rect x="56" y="412" width="6" height="128" fill="#14284B"/>
+    <text x="80" y="446" font-size="14" font-weight="bold" fill="#14284B">ACT 1 · P01–P03 · 1:30</text>
+    <text x="80" y="478" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="bold" fill="#1B2430">Principles &amp; Protocol</text>
+    <text x="80" y="510" font-size="16" fill="#526071">InfoNCE vs. Sigmoid · Anti-Leakage CV</text>
+  </g>
+
+  <g id="cover-pillar-2" data-pptx-bounds="456 408 368 136">
+    <g id="p01-pillar-bg-2" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="snip1Rect" data-pptx-frame="456 412 368 128" data-pptx-av-adj="val 11000" fill="#F4F6F9" stroke="#D5DCE4" stroke-width="1.2">
+      <path d="M 456 412 L 809.92 412 L 824 426.08 L 824 540 L 456 540 Z"/>
+    </g>
+    <rect x="456" y="412" width="6" height="128" fill="#0F766E"/>
+    <text x="480" y="446" font-size="14" font-weight="bold" fill="#0F766E">ACT 2 · P04–P06 · 1:35</text>
+    <text x="480" y="478" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="bold" fill="#1B2430">Geometry &amp; Reranking</text>
+    <text x="480" y="510" font-size="16" fill="#526071">Modality Gap · DimRed · CSLS / Dual-SM</text>
+  </g>
+
+  <g id="cover-pillar-3" data-pptx-bounds="856 408 368 136">
+    <g id="p01-pillar-bg-3" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="snip1Rect" data-pptx-frame="856 412 368 128" data-pptx-av-adj="val 11000" fill="#F4F6F9" stroke="#D5DCE4" stroke-width="1.2">
+      <path d="M 856 412 L 1209.92 412 L 1224 426.08 L 1224 540 L 856 540 Z"/>
+    </g>
+    <rect x="856" y="412" width="6" height="128" fill="#C83E3B"/>
+    <text x="880" y="446" font-size="14" font-weight="bold" fill="#C83E3B">ACT 3 · P07–P09 · 1:30</text>
+    <text x="880" y="478" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="bold" fill="#1B2430">Adaptation &amp; Limits</text>
+    <text x="880" y="510" font-size="16" fill="#526071">NegCLIP-lite · Winoground · Takeaways</text>
+  </g>
+
+  <g id="cover-presenters" data-pptx-bounds="56 594 1168 84">
+    <text x="56" y="622" font-size="14" font-weight="bold" fill="#526071">PRESENTERS (GROUP X)</text>
+    <text x="56" y="656" font-size="20" fill="#1B2430">
+      <tspan font-weight="bold" fill="#14284B">Benyi Chen</tspan> (P01–P03)   ·   <tspan font-weight="bold" fill="#0F766E">Muyao Yan</tspan> (P04–P06)   ·   <tspan font-weight="bold" fill="#C83E3B">Jianheng Qiao</tspan> (P07–P09)
+    </text>
+    <text x="1224" y="656" text-anchor="end" font-size="15" fill="#526071">01 / 09</text>
+  </g>
+</svg>

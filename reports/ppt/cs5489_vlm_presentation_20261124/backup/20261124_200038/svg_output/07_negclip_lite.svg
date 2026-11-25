@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" data-pptx-page-role="content" font-family="'Segoe UI', Arial, Helvetica, sans-serif">
+  <rect id="bg-canvas" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#FFFFFF"/>
+  <rect id="deco-top-bar" data-pptx-role="decoration" x="0" y="0" width="1280" height="6" fill="#C83E3B"/>
+  <line id="deco-header-rule" data-pptx-role="decoration" x1="56" y1="112" x2="1224" y2="112" stroke="#D5DCE4" stroke-width="1"/>
+
+  <g id="header" data-pptx-bounds="56 24 1168 82" font-weight="bold">
+    <text x="56" y="46" font-size="14" fill="#C83E3B" letter-spacing="1">PART 3 · PHASE 2 LIGHTWEIGHT ADAPTATION · JIANHENG QIAO</text>
+    <text x="1224" y="46" text-anchor="end" font-size="14" fill="#526071">07 / 09</text>
+    <text x="56" y="92" font-family="Georgia, 'Times New Roman', serif" font-size="32" fill="#14284B">NegCLIP-lite: 4.51% Params, +22.4% Hard-Neg</text>
+  </g>
+
+  <g id="figure-negclip-lite" data-pptx-bounds="56 122 1168 392">
+    <rect x="56" y="122" width="1168" height="392" rx="6" fill="#FFFFFF" stroke="#D5DCE4" stroke-width="1"/>
+    <image href="../images/dev_phase2_negclip_lite.png" x="137" y="126" width="1006" height="384" preserveAspectRatio="xMidYMid meet"/>
+  </g>
+
+  <g id="negclip-card-1" data-pptx-bounds="56 530 372 152">
+    <rect x="56" y="530" width="372" height="152" rx="6" fill="#F4F6F9"/>
+    <rect x="56" y="530" width="372" height="4" fill="#14284B"/>
+    <use data-icon="tabler-outline/cpu" x="74" y="548" width="22" height="22" fill="#14284B" stroke-width="2"/>
+    <text x="104" y="565" font-size="14" font-weight="bold" fill="#14284B">PARAMETER-EFFICIENT (CFG1)</text>
+    <text x="74" y="604" font-size="20" fill="#1B2430">
+      <tspan x="74" dy="0"><tspan font-weight="bold" fill="#14284B">6.83M</tspan> / 151M Params (<tspan font-weight="bold" fill="#0F766E">4.51%</tspan>)</tspan>
+      <tspan x="74" dy="28" font-size="16" fill="#526071">Last 2 text blocks + proj + τ (ep 3)</tspan>
+      <tspan x="74" dy="22" font-size="15" fill="#526071">3K COCO train · lr=1e-5 · w_hn=0.5</tspan>
+    </text>
+  </g>
+
+  <g id="negclip-card-2" data-pptx-bounds="454 530 372 152">
+    <rect x="454" y="530" width="372" height="152" rx="6" fill="#F4F6F9"/>
+    <rect x="454" y="530" width="372" height="4" fill="#0F766E"/>
+    <text x="474" y="565" font-size="14" font-weight="bold" fill="#0F766E">HELD-OUT HARD-NEG ACCURACY</text>
+    <text x="474" y="604" font-size="20" fill="#1B2430">
+      <tspan x="474" dy="0">65.59% → <tspan font-weight="bold" fill="#0F766E">88.02%</tspan> (+22.43%)</tspan>
+      <tspan x="474" dy="28" font-size="16" fill="#526071">Pairwise acc on 5,002 test captions</tspan>
+      <tspan x="474" dy="22" font-size="15" fill="#526071">Strong in-domain word-order gain.</tspan>
+    </text>
+  </g>
+
+  <g id="negclip-card-3" data-pptx-bounds="852 530 372 152">
+    <rect x="852" y="530" width="372" height="152" rx="6" fill="#F4F6F9"/>
+    <rect x="852" y="530" width="372" height="4" fill="#C83E3B"/>
+    <text x="872" y="565" font-size="14" font-weight="bold" fill="#C83E3B">ADDITIVE WITH DUAL-SOFTMAX</text>
+    <text x="872" y="604" font-size="20" fill="#1B2430">
+      <tspan x="872" dy="0">Cosine 62.3% → +DS <tspan font-weight="bold" fill="#0F766E">69.51%</tspan></tspan>
+      <tspan x="872" dy="28" font-size="16" fill="#526071">T2I +3.52% (cos) · +1.20% (+DS)</tspan>
+      <tspan x="872" dy="22" font-size="15" fill="#526071">Both T2I gains verified (p &lt; 0.001).</tspan>
+    </text>
+  </g>
+</svg>

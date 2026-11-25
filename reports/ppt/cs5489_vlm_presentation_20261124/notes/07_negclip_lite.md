@@ -1,0 +1,3 @@
+[Speaker 3: Jianheng Qiao | 3:05–3:35]
+
+Thanks, Muyao. In Phase 2, NegCLIP-lite tests lightweight hard-negative adaptation on our 3,000 training images using rule-based word-swapped negatives. We unfreeze just 6.83 million parameters — 4.51% of CLIP ViT-B/32, covering the last two text blocks, projection, and temperature. Selected on dev at epoch 3, held-out COCO hard-negative accuracy jumps 22.43 points from 65.59% to 88.02%. Crucially, these gains stack with Dual-Softmax to reach 69.51% Mean Recall at 1, keeping a significant 1.20-point T2I advantage.

@@ -1,0 +1,3 @@
+[Speaker 3: Jianheng Qiao | 3:35–4:05]
+
+Yet full 400-group Winoground exposes an architectural ceiling. Against the exact 16.67% random Group Score, every dual encoder remains below chance: CLIP ViT-B/32 scores 8.50% (8.75% raw, replicating CVPR 2022), RN50 7.25%, NegCLIP-lite 9.00% with relation accuracy rising from 4.72% to 6.01%, and SigLIP only 10.25%. Our fixed-seed cases clarify why: on Group 14, "mug in grass" versus "grass in mug", only SigLIP passes; on Group 244, "knife left / fork right", every model scores zero.

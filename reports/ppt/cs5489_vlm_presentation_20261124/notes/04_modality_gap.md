@@ -1,0 +1,3 @@
+[Speaker 2: Muyao Yan | 1:30–2:00]
+
+Thanks, Benyi. Our 2D PCA plot shows a stark Modality Gap: CLIP vision and text vectors sit in separate cones, with a held-out centroid L2 distance of 0.811, and 1.046 for SigLIP. Dev-fit ZCA alignment collapses that gap to 0.043, but reveals directional asymmetry: text-to-image rises 1.62%, while image-to-text drops 4.20% as global whitening distorts visual neighborhoods. K-Means clustering on dev also shows sports scenes lag at 49.2% versus 81 to 85% for food and indoor scenes.

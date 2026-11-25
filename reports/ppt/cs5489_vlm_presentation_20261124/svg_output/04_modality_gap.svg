@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" data-pptx-page-role="content" font-family="'Segoe UI', Arial, Helvetica, sans-serif">
+  <rect id="bg-canvas" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#FFFFFF"/>
+  <rect id="deco-top-bar" data-pptx-role="decoration" x="0" y="0" width="1280" height="6" fill="#0F766E"/>
+  <line id="deco-header-rule" data-pptx-role="decoration" x1="56" y1="112" x2="1224" y2="112" stroke="#D5DCE4" stroke-width="1"/>
+
+  <g id="header" data-pptx-bounds="56 24 1168 82" font-weight="bold">
+    <text x="56" y="46" font-size="14" fill="#0F766E" letter-spacing="1">PART 2 · EMBEDDING GEOMETRY DIAGNOSTICS · MUYAO YAN</text>
+    <text x="1224" y="46" text-anchor="end" font-size="14" fill="#526071">04 / 09</text>
+    <text x="56" y="92" font-family="Georgia, 'Times New Roman', serif" font-size="32" fill="#14284B">Modality Gap: Distinct Cones &amp; Asymmetric Alignment</text>
+  </g>
+
+  <g id="figure-modality-gap" data-pptx-bounds="56 124 1168 394">
+    <rect x="56" y="124" width="1168" height="394" rx="6" fill="#FFFFFF" stroke="#D5DCE4" stroke-width="1"/>
+    <image href="../images/dev_modality_gap_pca.png" x="180" y="132" width="920" height="377" preserveAspectRatio="xMidYMid meet"/>
+  </g>
+
+  <g id="gap-card-1" data-pptx-bounds="56 534 372 146">
+    <rect x="56" y="534" width="372" height="146" rx="6" fill="#F4F6F9"/>
+    <rect x="56" y="534" width="372" height="4" fill="#C83E3B"/>
+    <use data-icon="tabler-outline/chart-dots" x="74" y="552" width="22" height="22" fill="#C83E3B" stroke-width="2"/>
+    <text x="104" y="569" font-size="15" font-weight="bold" fill="#C83E3B">CENTROID L2 GAP (TEST)</text>
+    <text x="74" y="610" font-size="20" fill="#1B2430">
+      <tspan x="74" dy="0">CLIP B/32: <tspan font-weight="bold" fill="#14284B">0.811 → 0.043</tspan></tspan>
+      <tspan x="74" dy="28" font-size="16" fill="#526071">RN50 0.806→0.046 · SigLIP 1.046→0.044</tspan>
+    </text>
+  </g>
+
+  <g id="gap-card-2" data-pptx-bounds="454 534 372 146">
+    <rect x="454" y="534" width="372" height="146" rx="6" fill="#F4F6F9"/>
+    <rect x="454" y="534" width="372" height="4" fill="#14284B"/>
+    <text x="474" y="569" font-size="15" font-weight="bold" fill="#14284B">ZCA ALIGNER ASYMMETRY (DEV-FIT)</text>
+    <text x="474" y="608" font-size="20" fill="#1B2430">
+      <tspan x="474" dy="0">T2I <tspan font-weight="bold" fill="#0F766E">+1.62%</tspan> vs. I2T <tspan font-weight="bold" fill="#C83E3B">−4.20%</tspan></tspan>
+      <tspan x="474" dy="28" font-size="15" fill="#526071">p=0.022 / p&lt;0.001 · whitening hurts I2T.</tspan>
+    </text>
+  </g>
+
+  <g id="gap-card-3" data-pptx-bounds="852 534 372 146">
+    <rect x="852" y="534" width="372" height="146" rx="6" fill="#F4F6F9"/>
+    <rect x="852" y="534" width="372" height="4" fill="#0F766E"/>
+    <text x="872" y="569" font-size="15" font-weight="bold" fill="#0F766E">K-MEANS DIFFICULTY (K=8, SIL=0.125)</text>
+    <text x="872" y="608" font-size="20" fill="#1B2430">
+      <tspan x="872" dy="0">Sports <tspan font-weight="bold" fill="#C83E3B">49.2%</tspan> vs. Food <tspan font-weight="bold" fill="#0F766E">81–85%</tspan></tspan>
+      <tspan x="872" dy="28" font-size="15" fill="#526071">Dynamic action scenes remain hardest for I2T.</tspan>
+    </text>
+  </g>
+</svg>

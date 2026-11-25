@@ -1,0 +1,783 @@
+{
+  "schema": "ppt-master.svg-quality-report.v1",
+  "stage": "final",
+  "target": "/Users/Link/Course/CS5489 Machine learning/coursework/reports/ppt/cs5489_vlm_presentation_20261124",
+  "source_fingerprint": {
+    "algorithm": "sha256",
+    "digest": "220f18829a7cfa8a9756874b1298380e5dba1fd7a006e1497ee5d650a8d0652b",
+    "file_count": 9,
+    "files": [
+      {
+        "file": "01_cover.svg",
+        "sha256": "cc365d081761ef484aeeddf43617dd2dd65f35fd232f2caab907c3ef83bfb985"
+      },
+      {
+        "file": "02_contrastive_principles.svg",
+        "sha256": "3fda3c09ab438f7118920fd555aaa96f67aa377b634a4a554628c5a5c49c7ce6"
+      },
+      {
+        "file": "03_protocol_datasets.svg",
+        "sha256": "2c8c371869753f8ceee68f691c58cefb60a9562a6ff082cd2361922d12f90c49"
+      },
+      {
+        "file": "04_modality_gap.svg",
+        "sha256": "08b10ee745f789bcdd7df0b909fb3447ec0d4e21e316719daacd4a11c389d3e7"
+      },
+      {
+        "file": "05_hubness_dimred.svg",
+        "sha256": "4ea0210a6421e68c76c5cb7afc45fb46deea6f1cd31fb637fdeeabc432d675b6"
+      },
+      {
+        "file": "06_test_results_bootstrap.svg",
+        "sha256": "8d7efb85d62c8b88791d4813ad560636b9f057ca4734aa3e1591be3be3ff4c5a"
+      },
+      {
+        "file": "07_negclip_lite.svg",
+        "sha256": "06dc334aeaba5e6411d971b9a050f165ad614d0d3a9f8fe42a5b0f0c5e059b79"
+      },
+      {
+        "file": "08_winoground_limits.svg",
+        "sha256": "0acaf02f5ec506b808366a9ea911cd2d1c914eb5636bd47238122f22a624b7d5"
+      },
+      {
+        "file": "09_takeaways_closing.svg",
+        "sha256": "38ae47c5770256615980d41007bbbc108bea096fc2b6d9bf0356cfcbf998b81f"
+      }
+    ]
+  },
+  "summary": {
+    "total": 9,
+    "passed": 8,
+    "warnings": 1,
+    "errors": 0
+  },
+  "issue_types": {},
+  "categories": {
+    "blocking": {
+      "count": 0,
+      "issues": []
+    },
+    "introduced": {
+      "count": 1,
+      "issues": [
+        {
+          "file": "08_winoground_limits.svg",
+          "message": "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (2 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): tspan[34]:fill '#1B2430' -> None; tspan[34]:font-size '17' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
+        }
+      ]
+    },
+    "inherited": {
+      "count": 0,
+      "issues": []
+    },
+    "source-import": {
+      "count": 0,
+      "summary": {
+        "warning_count": 0,
+        "by_code": {}
+      }
+    }
+  },
+  "drift": {
+    "colors": {
+      "#224473": [
+        "01_cover.svg",
+        "03_protocol_datasets.svg",
+        "09_takeaways_closing.svg"
+      ],
+      "#93C5FD": [
+        "02_contrastive_principles.svg",
+        "03_protocol_datasets.svg"
+      ],
+      "#99F6E4": [
+        "03_protocol_datasets.svg",
+        "09_takeaways_closing.svg"
+      ],
+      "#BFDBFE": [
+        "03_protocol_datasets.svg"
+      ],
+      "#CBD5E1": [
+        "03_protocol_datasets.svg",
+        "09_takeaways_closing.svg"
+      ],
+      "#CCFBF1": [
+        "03_protocol_datasets.svg"
+      ],
+      "#E2E8F0": [
+        "03_protocol_datasets.svg"
+      ],
+      "#F0FDFA": [
+        "03_protocol_datasets.svg"
+      ],
+      "#FECACA": [
+        "03_protocol_datasets.svg"
+      ],
+      "#FEE2E2": [
+        "03_protocol_datasets.svg"
+      ],
+      "#FEF2F2": [
+        "03_protocol_datasets.svg"
+      ]
+    },
+    "fonts": {},
+    "sizes": {
+      "26": [
+        "09_takeaways_closing.svg"
+      ]
+    }
+  },
+  "carrier_receipt": {
+    "scope": "informational-not-a-quota",
+    "pages": 9,
+    "totals": {
+      "text_elements": 123,
+      "image_placements": 5,
+      "icons": 12,
+      "svg_geometry_elements": 87,
+      "preset_shapes": 11,
+      "page_frame_elements": 29,
+      "marker_uses": 0,
+      "inline_emphasis_runs": 46,
+      "gradient_uses": 3,
+      "filter_uses": 0,
+      "text_effects": 0
+    },
+    "pages_with": {
+      "images": 5,
+      "icons": 9,
+      "presets": 4,
+      "charts": 0,
+      "tables": 0,
+      "formulas": 2,
+      "inline_emphasis_runs": 9,
+      "gradient_uses": 2,
+      "filter_uses": 0,
+      "text_effects": 0
+    },
+    "relationship_pages": 0,
+    "geometry_elements": {
+      "circle": 0,
+      "ellipse": 0,
+      "line": 14,
+      "path": 0,
+      "polygon": 0,
+      "polyline": 0,
+      "rect": 73
+    },
+    "preset_names": {
+      "chevron": 3,
+      "homePlate": 1,
+      "rightArrow": 1,
+      "snip1Rect": 6
+    },
+    "native_objects": {
+      "chart": 0,
+      "formula_block": 2,
+      "formula_inline": 1,
+      "other": 0,
+      "table": 0
+    },
+    "image_page_max_frame_share_range": [
+      0.3763,
+      0.4508
+    ]
+  },
+  "project_issues": {
+    "template": [],
+    "animation": [],
+    "illustration": [],
+    "communication_trace": [],
+    "pptx_structure": []
+  },
+  "files": [
+    {
+      "file": "01_cover.svg",
+      "path": "reports/ppt/cs5489_vlm_presentation_20261124/svg_output/01_cover.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 17,
+          "images": {
+            "placements": 0,
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 1,
+          "effects": {
+            "inline_emphasis_runs": 5,
+            "gradient_uses": 2,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 6,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 2,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 3,
+            "preset_names": {
+              "snip1Rect": 3
+            },
+            "page_frame_elements": 4,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "'Segoe UI', Arial, Helvetica, sans-serif",
+          "Georgia, 'Times New Roman', serif"
+        ],
+        "text_elements": 17,
+        "tspan_elements": 8,
+        "contextual_values": {
+          "colors": [
+            "#224473"
+          ]
+        }
+      },
+      "passed": true,
+      "source_sha256": "cc365d081761ef484aeeddf43617dd2dd65f35fd232f2caab907c3ef83bfb985"
+    },
+    {
+      "file": "02_contrastive_principles.svg",
+      "path": "reports/ppt/cs5489_vlm_presentation_20261124/svg_output/02_contrastive_principles.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 15,
+          "images": {
+            "placements": 0,
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 2,
+          "effects": {
+            "inline_emphasis_runs": 7,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 10,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 2,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 1,
+            "preset_names": {
+              "rightArrow": 1
+            },
+            "page_frame_elements": 4,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 2,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "'Segoe UI', Arial, Helvetica, sans-serif",
+          "Consolas, 'Courier New', monospace",
+          "Georgia, 'Times New Roman', serif"
+        ],
+        "text_elements": 15,
+        "tspan_elements": 19,
+        "contextual_values": {
+          "colors": [
+            "#93C5FD"
+          ]
+        }
+      },
+      "passed": true,
+      "source_sha256": "3fda3c09ab438f7118920fd555aaa96f67aa377b634a4a554628c5a5c49c7ce6"
+    },
+    {
+      "file": "03_protocol_datasets.svg",
+      "path": "reports/ppt/cs5489_vlm_presentation_20261124/svg_output/03_protocol_datasets.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 32,
+          "images": {
+            "placements": 0,
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 1,
+          "effects": {
+            "inline_emphasis_runs": 2,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 8,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 4,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 4,
+            "preset_names": {
+              "chevron": 3,
+              "homePlate": 1
+            },
+            "page_frame_elements": 3,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "'Segoe UI', Arial, Helvetica, sans-serif",
+          "Georgia, 'Times New Roman', serif"
+        ],
+        "text_elements": 32,
+        "tspan_elements": 9,
+        "contextual_values": {
+          "colors": [
+            "#224473",
+            "#93C5FD",
+            "#99F6E4",
+            "#BFDBFE",
+            "#CBD5E1",
+            "#CCFBF1",
+            "#E2E8F0",
+            "#F0FDFA",
+            "#FECACA",
+            "#FEE2E2",
+            "#FEF2F2"
+          ]
+        }
+      },
+      "passed": true,
+      "source_sha256": "2c8c371869753f8ceee68f691c58cefb60a9562a6ff082cd2361922d12f90c49"
+    },
+    {
+      "file": "04_modality_gap.svg",
+      "path": "reports/ppt/cs5489_vlm_presentation_20261124/svg_output/04_modality_gap.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 9,
+          "images": {
+            "placements": 1,
+            "files": [
+              "dev_modality_gap_pca.png"
+            ],
+            "max_frame_share": 0.3763
+          },
+          "icons": 1,
+          "effects": {
+            "inline_emphasis_runs": 5,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 9,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 1,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 3,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "'Segoe UI', Arial, Helvetica, sans-serif",
+          "Georgia, 'Times New Roman', serif"
+        ],
+        "text_elements": 9,
+        "tspan_elements": 11
+      },
+      "passed": true,
+      "source_sha256": "08b10ee745f789bcdd7df0b909fb3447ec0d4e21e316719daacd4a11c389d3e7"
+    },
+    {
+      "file": "05_hubness_dimred.svg",
+      "path": "reports/ppt/cs5489_vlm_presentation_20261124/svg_output/05_hubness_dimred.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 10,
+          "images": {
+            "placements": 1,
+            "files": [
+              "final_test_hubness_and_dimred.png"
+            ],
+            "max_frame_share": 0.4399
+          },
+          "icons": 1,
+          "effects": {
+            "inline_emphasis_runs": 4,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 9,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 1,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 3,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 1,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "'Segoe UI', Arial, Helvetica, sans-serif",
+          "Georgia, 'Times New Roman', serif"
+        ],
+        "text_elements": 10,
+        "tspan_elements": 13
+      },
+      "passed": true,
+      "source_sha256": "4ea0210a6421e68c76c5cb7afc45fb46deea6f1cd31fb637fdeeabc432d675b6"
+    },
+    {
+      "file": "06_test_results_bootstrap.svg",
+      "path": "reports/ppt/cs5489_vlm_presentation_20261124/svg_output/06_test_results_bootstrap.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 9,
+          "images": {
+            "placements": 1,
+            "files": [
+              "final_test_model_method_comparison.png"
+            ],
+            "max_frame_share": 0.44
+          },
+          "icons": 1,
+          "effects": {
+            "inline_emphasis_runs": 4,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 9,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 1,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 3,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "'Segoe UI', Arial, Helvetica, sans-serif",
+          "Georgia, 'Times New Roman', serif"
+        ],
+        "text_elements": 9,
+        "tspan_elements": 13
+      },
+      "passed": true,
+      "source_sha256": "8d7efb85d62c8b88791d4813ad560636b9f057ca4734aa3e1591be3be3ff4c5a"
+    },
+    {
+      "file": "07_negclip_lite.svg",
+      "path": "reports/ppt/cs5489_vlm_presentation_20261124/svg_output/07_negclip_lite.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 9,
+          "images": {
+            "placements": 1,
+            "files": [
+              "dev_phase2_negclip_lite.png"
+            ],
+            "max_frame_share": 0.4192
+          },
+          "icons": 1,
+          "effects": {
+            "inline_emphasis_runs": 4,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 9,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 1,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 3,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "'Segoe UI', Arial, Helvetica, sans-serif",
+          "Georgia, 'Times New Roman', serif"
+        ],
+        "text_elements": 9,
+        "tspan_elements": 13
+      },
+      "passed": true,
+      "source_sha256": "06dc334aeaba5e6411d971b9a050f165ad614d0d3a9f8fe42a5b0f0c5e059b79"
+    },
+    {
+      "file": "08_winoground_limits.svg",
+      "path": "reports/ppt/cs5489_vlm_presentation_20261124/svg_output/08_winoground_limits.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [
+        "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (2 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): tspan[34]:fill '#1B2430' -> None; tspan[34]:font-size '17' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 7,
+          "images": {
+            "placements": 1,
+            "files": [
+              "final_winoground_comparison.png"
+            ],
+            "max_frame_share": 0.4508
+          },
+          "icons": 1,
+          "effects": {
+            "inline_emphasis_runs": 8,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 7,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 1,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 3,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "'Segoe UI', Arial, Helvetica, sans-serif",
+          "Georgia, 'Times New Roman', serif"
+        ],
+        "text_elements": 7,
+        "tspan_elements": 14
+      },
+      "passed": true,
+      "source_sha256": "0acaf02f5ec506b808366a9ea911cd2d1c914eb5636bd47238122f22a624b7d5"
+    },
+    {
+      "file": "09_takeaways_closing.svg",
+      "path": "reports/ppt/cs5489_vlm_presentation_20261124/svg_output/09_takeaways_closing.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 15,
+          "images": {
+            "placements": 0,
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 3,
+          "effects": {
+            "inline_emphasis_runs": 7,
+            "gradient_uses": 1,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 6,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 1,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 3,
+            "preset_names": {
+              "snip1Rect": 3
+            },
+            "page_frame_elements": 3,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "'Segoe UI', Arial, Helvetica, sans-serif",
+          "Consolas, 'Courier New', monospace",
+          "Georgia, 'Times New Roman', serif"
+        ],
+        "text_elements": 15,
+        "tspan_elements": 25,
+        "contextual_values": {
+          "colors": [
+            "#224473",
+            "#99F6E4",
+            "#CBD5E1"
+          ]
+        },
+        "sparse_typography_sizes": {
+          "26": 1
+        }
+      },
+      "passed": true,
+      "source_sha256": "38ae47c5770256615980d41007bbbc108bea096fc2b6d9bf0356cfcbf998b81f"
+    }
+  ]
+}

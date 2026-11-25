@@ -1,0 +1,3 @@
+[Speaker 2: Muyao Yan | 2:00–2:30]
+
+Our held-out diagnostics pinpoint two fixable geometric bottlenecks. On the left, baseline CLIP suffers severe hubness: one hub image appears in 407 top-10 lists with skewness 2.15. CSLS penalizes local k-NN density, while Dual-Softmax normalizes both axes at temperature 0.02, cutting Max Hub by 73% to 110 and skewness to negative 0.04. On the right, naive stacked PCA collapses to 40.1% at 256d, whereas modality-centered PCA removes the gap axis first and leads at 64d and 32d.

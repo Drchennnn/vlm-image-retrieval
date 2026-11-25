@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" data-pptx-page-role="content" font-family="'Segoe UI', Arial, Helvetica, sans-serif">
+  <rect id="bg-canvas" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#FFFFFF"/>
+  <rect id="deco-top-bar" data-pptx-role="decoration" x="0" y="0" width="1280" height="6" fill="#0F766E"/>
+  <line id="deco-header-rule" data-pptx-role="decoration" x1="56" y1="112" x2="1224" y2="112" stroke="#D5DCE4" stroke-width="1"/>
+
+  <g id="header" data-pptx-bounds="56 24 1168 82" font-weight="bold">
+    <text x="56" y="46" font-size="14" fill="#0F766E" letter-spacing="1">PART 2 · HUBNESS MITIGATION &amp; 3-WAY DIMRED · MUYAO YAN</text>
+    <text x="1224" y="46" text-anchor="end" font-size="14" fill="#526071">05 / 09</text>
+    <text x="56" y="92" font-family="Georgia, 'Times New Roman', serif" font-size="32" fill="#14284B">Dual-Softmax Cuts Hubs; Centering Saves PCA</text>
+  </g>
+
+  <g id="figure-hubness-dimred" data-pptx-bounds="56 122 1168 394">
+    <rect x="56" y="122" width="1168" height="394" rx="6" fill="#FFFFFF" stroke="#D5DCE4" stroke-width="1"/>
+    <image href="../images/final_test_hubness_and_dimred.png" x="108" y="128" width="1064" height="381" preserveAspectRatio="xMidYMid meet"/>
+  </g>
+
+  <g id="hub-card-1" data-pptx-bounds="56 530 372 152">
+    <rect x="56" y="530" width="372" height="152" rx="6" fill="#F4F6F9"/>
+    <rect x="56" y="530" width="372" height="4" fill="#0F766E"/>
+    <use data-icon="tabler-outline/adjustments" x="74" y="548" width="22" height="22" fill="#0F766E" stroke-width="2"/>
+    <text x="104" y="565" font-size="15" font-weight="bold" fill="#0F766E">73% TOP-10 HUB REDUCTION (TEST)</text>
+    <text x="74" y="604" font-size="20" fill="#1B2430">
+      <tspan x="74" dy="0">Max Hub <tspan font-weight="bold" fill="#0F766E">407 → 110</tspan> (CLIP B/32)</tspan>
+      <tspan x="74" dy="28" font-size="16" fill="#526071">Skew 2.15 → −0.04 · Gini 0.390 → 0.208</tspan>
+      <tspan x="74" dy="22" font-size="15" fill="#526071">Balanced retrieval across gallery images.</tspan>
+    </text>
+  </g>
+
+  <g id="hub-card-2" data-pptx-bounds="454 530 372 152">
+    <rect x="454" y="530" width="372" height="152" rx="6" fill="#F4F6F9"/>
+    <rect x="454" y="530" width="372" height="4" fill="#14284B"/>
+    <text x="474" y="565" font-size="15" font-weight="bold" fill="#14284B">5-FOLD CV RERANKING FORMULATION</text>
+    <text x="474" y="604" font-size="16" fill="#14284B">
+      <tspan data-pptx-inline-formula="S_{\text{CSLS}}(x,y) = 2\cos(x,y) - r_T(x) - r_I(y)">S_CSLS(x,y) = 2cos(x,y) − r_T(x) − r_I(y)</tspan>
+    </text>
+    <text x="474" y="636" font-size="16" fill="#526071">
+      <tspan x="474" dy="0">CSLS (k=5/10) penalizes dense hubs;</tspan>
+      <tspan x="474" dy="22">Dual-Softmax (τ=0.02) normalizes both axes.</tspan>
+    </text>
+  </g>
+
+  <g id="hub-card-3" data-pptx-bounds="852 530 372 152">
+    <rect x="852" y="530" width="372" height="152" rx="6" fill="#F4F6F9"/>
+    <rect x="852" y="530" width="372" height="4" fill="#C83E3B"/>
+    <text x="872" y="565" font-size="15" font-weight="bold" fill="#C83E3B">3-WAY DIMRED (DEV-FIT ON TEST)</text>
+    <text x="872" y="604" font-size="20" fill="#1B2430">
+      <tspan x="872" dy="0">256d: Naive <tspan font-weight="bold" fill="#C83E3B">40.1%</tspan> vs. SVD <tspan font-weight="bold" fill="#14284B">58.5%</tspan></tspan>
+      <tspan x="872" dy="28" font-size="15" fill="#526071">64d/32d: Centered PCA wins (<tspan font-weight="bold" fill="#0F766E">40.8% / 24.9%</tspan>)</tspan>
+      <tspan x="872" dy="22" font-size="15" fill="#526071">Removing gap axis protects cross-modal signal.</tspan>
+    </text>
+  </g>
+</svg>

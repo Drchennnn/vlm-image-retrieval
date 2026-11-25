@@ -1,0 +1,83 @@
+{
+  "roles": {
+    "body": {
+      "family": "'Segoe UI', Arial, Helvetica, sans-serif",
+      "size": 22.0,
+      "weight": "normal",
+      "cjk_chars_per_100px": 4.3,
+      "latin_chars_per_100px": 9.7,
+      "caps_chars_per_100px": 8.2,
+      "digits_chars_per_100px": 8.0,
+      "citation_chars_per_100px": 9.3,
+      "script_clusters_per_100px": {},
+      "longest_planned_line": {
+        "px": 2224.8,
+        "slide": "P09",
+        "text": "02 Know the Dual-Encoder Ceiling: NegCL…"
+      }
+    },
+    "title": {
+      "family": "Georgia, 'Times New Roman', serif",
+      "size": 34.0,
+      "weight": "normal",
+      "cjk_chars_per_100px": 2.6,
+      "latin_chars_per_100px": 5.7,
+      "caps_chars_per_100px": 3.9,
+      "digits_chars_per_100px": 4.8,
+      "citation_chars_per_100px": 5.4,
+      "script_clusters_per_100px": {},
+      "longest_planned_line": {
+        "px": 1377.9,
+        "slide": "P07",
+        "text": "NegCLIP-lite Trains 4.51% Params — +22.…"
+      }
+    },
+    "subtitle": {
+      "family": "Georgia, 'Times New Roman', serif",
+      "size": 19.0,
+      "weight": "normal",
+      "cjk_chars_per_100px": 4.7,
+      "latin_chars_per_100px": 10.2,
+      "caps_chars_per_100px": 7.0,
+      "digits_chars_per_100px": 8.6,
+      "citation_chars_per_100px": 9.6,
+      "script_clusters_per_100px": {},
+      "longest_planned_line": {
+        "px": 1966.6,
+        "slide": "P08",
+        "text": "Despite 80.44% COCO retrieval and 88.02…"
+      }
+    },
+    "annotation": {
+      "family": "'Segoe UI', Arial, Helvetica, sans-serif",
+      "size": 14.0,
+      "weight": "normal",
+      "cjk_chars_per_100px": 6.7,
+      "latin_chars_per_100px": 15.2,
+      "caps_chars_per_100px": 12.9,
+      "digits_chars_per_100px": 12.5,
+      "citation_chars_per_100px": 14.5,
+      "script_clusters_per_100px": {},
+      "longest_planned_line": null
+    },
+    "display": {
+      "family": "'Segoe UI', Arial, Helvetica, sans-serif",
+      "size": 44.0,
+      "weight": "normal",
+      "cjk_chars_per_100px": 2.1,
+      "latin_chars_per_100px": 4.8,
+      "caps_chars_per_100px": 4.1,
+      "digits_chars_per_100px": 4.0,
+      "citation_chars_per_100px": 4.6,
+      "script_clusters_per_100px": {},
+      "longest_planned_line": null
+    }
+  },
+  "script_samples": {},
+  "source": "spec_lock.md",
+  "generated_at": "2026-11-24T11:53:04Z",
+  "notes": [
+    "role display (44px, at least twice body) has no display_family and uses body_family; declare display_family if it is display type",
+    "every role is measured at normal weight; recalibrate a role realized as bold deck-wide with --role NAME:FAMILY:SIZE:bold: bold widens Latin and digits about 7%, while the bundled advance table gives CJK one width for both weights"
+  ]
+}
