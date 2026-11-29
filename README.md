@@ -9,11 +9,8 @@
   <img src="https://img.shields.io/badge/PyTorch-2.15-1E3A5F?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch 2.15" />
   <img src="https://img.shields.io/badge/OpenCLIP-4.2.2-1E3A5F?style=flat-square" alt="OpenCLIP 4.2.2" />
   <img src="https://img.shields.io/badge/Tests-18%2F18%20passing-0F766E?style=flat-square" alt="18/18 tests passing" />
-  <img src="https://img.shields.io/badge/CityU%20HK-CS5489%20%C2%B7%20Group%20100-334155?style=flat-square" alt="CS5489 Group 100" />
+  <img src="https://img.shields.io/badge/Benchmarks-COCO%201K%20%C2%B7%20Winoground%20400-334155?style=flat-square" alt="Benchmarks COCO 1K and Winoground 400" />
 </p>
-
-**Benyi Chen** · **Muyao Yan** · **Jianheng Qiao**  
-*Department of Computer Science, City University of Hong Kong (2026/27 Semester A)*
 
 <p>
   <a href="#key-findings">Key Findings</a> ·
@@ -171,7 +168,7 @@ Every feature transform (means, ZCA matrices, PCA/SVD bases, K-Means centroids),
 │   ├── run_round5_final_eval.py           # One-shot held-out 1K test + 400-group Winoground + figures
 │   ├── run_supplementary_stats.py         # 10,000x joint Mean R@1 CIs & dev full-rank Naive PCA check
 │   ├── generate_report_tables.py          # Regenerate reports/RESULTS_SUMMARY.md from JSON artifacts
-│   └── package_code_zip.py                # Build clean ProjectGroup_100_Code.zip submission archive
+│   └── package_code_zip.py                # Build a clean standalone source archive (excluding data/weights)
 ├── tests/                                 # 18 synthetic unit tests (zero external downloads needed)
 └── reports/
     ├── RESULTS_SUMMARY.md                 # Complete auto-generated tables & figure index
@@ -268,10 +265,10 @@ python scripts/run_supplementary_stats.py
 python scripts/generate_report_tables.py
 ```
 
-### 4. Package Clean Code Submission Archive
+### 4. Package Clean Standalone Code Archive
 
 ```bash
-python scripts/package_code_zip.py --group 100
+python scripts/package_code_zip.py --group <ID>
 ```
 
 ---
