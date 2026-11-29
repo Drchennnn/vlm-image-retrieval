@@ -17,11 +17,10 @@ INCLUDE_DIRS = (
     "scripts",
     "tests",
     "configs",
-    "docs",
     "reports",
 )
 
-EXCLUDE_PARTS = frozenset({"__pycache__", ".pytest_cache", ".DS_Store", "archive"})
+EXCLUDE_PARTS = frozenset({"__pycache__", ".pytest_cache", ".DS_Store", "archive", "ppt"})
 
 
 def build_code_zip(repo_root: Path, out_zip: Path) -> int:
@@ -42,7 +41,7 @@ def build_code_zip(repo_root: Path, out_zip: Path) -> int:
                 if not p.is_file():
                     continue
                 rel = p.relative_to(repo_root)
-                if any(part in EXCLUDE_PARTS for part in rel.parts):
+                if any(part in EXCLUDE_PARTS or part.endswith(".egg-info") for part in rel.parts):
                     continue
                 if p.suffix in {".pyc", ".pyo", ".pt", ".pth", ".npz", ".npy", ".zip"}:
                     continue

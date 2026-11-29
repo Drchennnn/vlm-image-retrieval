@@ -43,21 +43,37 @@ Generated directly from `reports/dev_phase1_summary.json`, `reports/dev_phase2_s
 | NegCLIP-lite + CSLS (`k=5`) | 59.74 | 84.83 | 92.82 | 70.94 | 77.00 | 92.80 | 96.20 | 84.10 | **68.37** |
 | NegCLIP-lite + Dual-Softmax (`τ=0.02`) | 60.62 | 84.81 | 92.16 | 71.52 | 78.40 | 93.30 | 96.30 | 85.18 | **69.51** |
 
-## Table 4: 1,000× Image-Grouped Paired Bootstrap 95% CIs (Held-Out Test R@1)
+## Table 4: 1,000× Image-Grouped Directional Paired Bootstrap 95% CIs (Held-Out Test R@1)
 
-| Comparison (B − A) | T2I ΔR@1 (95% CI) | T2I $p$ | I2T ΔR@1 (95% CI) | I2T $p$ |
+| Comparison (B − A) | T2I ΔR@1 pp (95% CI) | T2I $p_{\text{boot}}$ | I2T ΔR@1 pp (95% CI) | I2T $p_{\text{boot}}$ |
 |---|---|---:|---|---:|
 | CLIP ViT-B/32: Prefix − Raw | +0.24 `[-0.50, +1.08]` | 0.614 | +1.60 `[-0.50, +3.60]` | 0.132 |
 | CLIP RN50: Prefix − Raw | +0.70 `[-0.04, +1.46]` | 0.058 | -0.20 `[-2.10, +1.70]` | 0.898 |
 | SigLIP B/16: Prefix − Raw | +0.44 `[-0.36, +1.14]` | 0.280 | +1.10 `[-0.50, +2.70]` | 0.200 |
-| CLIP ViT-B/32: Aligner (dev-fit) − Prefix | +1.62 `[+0.26, +2.94]` | 0.022 | -4.20 `[-6.70, -1.80]` | 0.000 |
-| CLIP ViT-B/32: CSLS − Prefix | +7.20 `[+6.04, +8.36]` | 0.000 | +5.30 `[+3.50, +7.30]` | 0.000 |
-| CLIP ViT-B/32: Dual-Softmax − Prefix | +9.48 `[+7.88, +11.02]` | 0.000 | +6.80 `[+4.60, +9.30]` | 0.000 |
-| CLIP RN50: Dual-Softmax − Prefix | +10.78 `[+9.06, +12.46]` | 0.000 | +6.00 `[+3.60, +8.30]` | 0.000 |
-| SigLIP B/16: Dual-Softmax − Prefix | +4.76 `[+3.54, +6.02]` | 0.000 | +5.70 `[+3.80, +7.30]` | 0.000 |
-| SigLIP B/16 − CLIP ViT-B/32 (Prefix) | +16.77 `[+14.74, +18.69]` | 0.000 | +12.20 `[+9.60, +15.20]` | 0.000 |
-| NegCLIP-lite − Frozen CLIP (Cosine) | +3.52 `[+2.62, +4.42]` | 0.000 | -0.30 `[-2.50, +2.00]` | 0.808 |
-| NegCLIP-lite − Frozen CLIP (Dual-Softmax) | +1.20 `[+0.56, +1.82]` | 0.000 | +0.10 `[-1.00, +1.10]` | 0.958 |
+| CLIP ViT-B/32: Aligner (dev-fit) − Prefix | +1.62 `[+0.26, +2.94]` | 0.022 | -4.20 `[-6.70, -1.80]` | <0.002 (0/1,000) |
+| CLIP ViT-B/32: CSLS − Prefix | +7.20 `[+6.04, +8.36]` | <0.002 (0/1,000) | +5.30 `[+3.50, +7.30]` | <0.002 (0/1,000) |
+| CLIP ViT-B/32: Dual-Softmax − Prefix | +9.48 `[+7.88, +11.02]` | <0.002 (0/1,000) | +6.80 `[+4.60, +9.30]` | <0.002 (0/1,000) |
+| CLIP RN50: Dual-Softmax − Prefix | +10.78 `[+9.06, +12.46]` | <0.002 (0/1,000) | +6.00 `[+3.60, +8.30]` | <0.002 (0/1,000) |
+| SigLIP B/16: Dual-Softmax − Prefix | +4.76 `[+3.54, +6.02]` | <0.002 (0/1,000) | +5.70 `[+3.80, +7.30]` | <0.002 (0/1,000) |
+| SigLIP B/16 − CLIP ViT-B/32 (Prefix) | +16.77 `[+14.74, +18.69]` | <0.002 (0/1,000) | +12.20 `[+9.60, +15.20]` | <0.002 (0/1,000) |
+| NegCLIP-lite − Frozen CLIP (Cosine) | +3.52 `[+2.62, +4.42]` | <0.002 (0/1,000) | -0.30 `[-2.50, +2.00]` | 0.808 |
+| NegCLIP-lite − Frozen CLIP (Dual-Softmax) | +1.20 `[+0.56, +1.82]` | <0.002 (0/1,000) | +0.10 `[-1.00, +1.10]` | 0.958 |
+
+### Table 4b: 10,000× Joint Image-Grouped Paired Bootstrap 95% CIs (Held-Out Mean R@1)
+
+| Comparison (B − A) | Mean R@1 (A → B) | ΔMean R@1 (pp) | Joint 95% CI (pp) |
+|---|---|---:|---|
+| clip_vit_b32: prefix - raw | 59.80% → 60.72% | +0.92 | `[-0.20, +2.03]` |
+| clip_vit_b32: Dual-Softmax - prefix | 60.72% → 68.86% | +8.14 | `[+6.79, +9.53]` |
+| clip_rn50: prefix - raw | 59.60% → 59.85% | +0.25 | `[-0.84, +1.35]` |
+| clip_rn50: Dual-Softmax - prefix | 59.85% → 68.24% | +8.39 | `[+6.99, +9.81]` |
+| siglip_vit_b16: prefix - raw | 74.44% → 75.21% | +0.77 | `[-0.12, +1.69]` |
+| siglip_vit_b16: Dual-Softmax - prefix | 75.21% → 80.44% | +5.23 | `[+4.12, +6.35]` |
+| CLIP ViT-B/32: aligner - prefix | 60.72% → 59.43% | -1.29 | `[-2.64, +0.06]` |
+| CLIP ViT-B/32: csls - prefix | 60.72% → 66.97% | +6.25 | `[+5.13, +7.42]` |
+| SigLIP - CLIP ViT-B/32 (prefix) | 60.72% → 75.21% | +14.49 | `[+12.73, +16.29]` |
+| NegCLIP-lite - Frozen CLIP (Cosine) | 60.72% → 62.33% | +1.61 | `[+0.44, +2.75]` |
+| NegCLIP-lite - Frozen CLIP (Dual-Softmax) | 68.86% → 69.51% | +0.65 | `[+0.05, +1.26]` |
 
 ## Table 5: Modality Gap & T2I Hubness Diagnostics (Held-Out Test)
 
@@ -69,13 +85,16 @@ Generated directly from `reports/dev_phase1_summary.json`, `reports/dev_phase2_s
 
 ## Table 6: Held-Out Test 3-Way Dimensionality Reduction (CLIP ViT-B/32, Fit on Dev)
 
+*Shared unprojected original baseline (512d, 1×, bypassing all transforms):* **60.72%** Mean R@1 (T2I 49.9 / I2T 71.5).
+
 | Dim (Compression) | Naive Stacked PCA Mean R@1 (T2I / I2T) | Uncentered SVD Mean R@1 (T2I / I2T) | Modality-Centered PCA Mean R@1 (T2I / I2T) |
 |---|---|---|---|
-| 512d (1×) | 60.72% (49.9 / 71.5) | 60.72% (49.9 / 71.5) | 60.72% (49.9 / 71.5) |
 | 256d (2×) | 40.09% (50.5 / 29.7) | 58.48% (48.0 / 69.0) | 57.23% (49.6 / 64.9) |
 | 128d (4×) | 34.21% (45.2 / 23.2) | 51.53% (41.9 / 61.2) | 52.64% (45.0 / 60.3) |
 | 64d (8×) | 23.55% (35.8 / 11.3) | 34.48% (28.5 / 40.5) | 40.75% (35.6 / 45.9) |
 | 32d (16×) | 14.36% (22.0 / 6.7) | 13.72% (11.6 / 15.8) | 24.94% (22.0 / 27.9) |
+
+- **Dev 5-Fold Full-Rank Naive PCA Diagnostic (CLIP ViT-B/32 I2T R@1)**: Original unprojected `88.00%` → Full-rank Naive PCA (512d) `53.60%` → 256d Naive PCA `50.60%`.
 
 ### K-Means Semantic Clusters on Dev (`CLIP ViT-B/32`, K=8, Silhouette=0.125)
 
@@ -99,7 +118,7 @@ Generated directly from `reports/dev_phase1_summary.json`, `reports/dev_phase2_s
 | `cfg2_text_adapter_lr3e5_hn1.0` | 6,830,849 (4.51%) | 2 | 61.12% (54.45 / 67.80) | 69.70% | 92.45% |
 | `cfg3_text_only_lr2e5_hn1.0` | 6,567,936 (4.34%) | 2 | 61.50% (54.21 / 68.80) | 69.43% | 91.57% |
 
-- **Held-out COCO Test Hard-Negative Pairwise Accuracy** (5,002 captions): Frozen CLIP `65.59%` → NegCLIP-lite **`88.02%`** (`+22.43%`).
+- **Held-out COCO Test Synthetic Hard-Negative Pairwise Accuracy** (5,002 captions): Frozen CLIP `65.59%` → NegCLIP-lite **`88.02%`** (`+22.43 pp`).
 
 ## Table 8: Full 400-Group Winoground Compositional Diagnostic (Strict Evaluation-Only)
 

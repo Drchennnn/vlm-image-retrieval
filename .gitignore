@@ -39,6 +39,10 @@ artifacts/
 # Local translated reference PDFs (keep original English PDFs tracked)
 paper/中*.pdf
 
+# Local Canvas submission staging & video recordings
+submission/
+*.mp4
+
 # Secrets & environment files
 .env
 .env.*

@@ -1,0 +1,110 @@
+{
+  "seed": 5489,
+  "joint_bootstrap_resamples": 10000,
+  "joint_mean_r1_bootstrap": {
+    "clip_vit_b32: prefix - raw": {
+      "mean_a": 59.8,
+      "mean_b": 60.72,
+      "delta_pp": 0.92,
+      "ci95_pp": [
+        -0.2,
+        2.03
+      ]
+    },
+    "clip_vit_b32: Dual-Softmax - prefix": {
+      "mean_a": 60.72,
+      "mean_b": 68.86,
+      "delta_pp": 8.14,
+      "ci95_pp": [
+        6.79,
+        9.53
+      ]
+    },
+    "clip_rn50: prefix - raw": {
+      "mean_a": 59.6,
+      "mean_b": 59.85,
+      "delta_pp": 0.25,
+      "ci95_pp": [
+        -0.84,
+        1.35
+      ]
+    },
+    "clip_rn50: Dual-Softmax - prefix": {
+      "mean_a": 59.85,
+      "mean_b": 68.24,
+      "delta_pp": 8.39,
+      "ci95_pp": [
+        6.99,
+        9.81
+      ]
+    },
+    "siglip_vit_b16: prefix - raw": {
+      "mean_a": 74.44,
+      "mean_b": 75.21,
+      "delta_pp": 0.77,
+      "ci95_pp": [
+        -0.12,
+        1.69
+      ]
+    },
+    "siglip_vit_b16: Dual-Softmax - prefix": {
+      "mean_a": 75.21,
+      "mean_b": 80.44,
+      "delta_pp": 5.23,
+      "ci95_pp": [
+        4.12,
+        6.35
+      ]
+    },
+    "CLIP ViT-B/32: aligner - prefix": {
+      "mean_a": 60.72,
+      "mean_b": 59.43,
+      "delta_pp": -1.29,
+      "ci95_pp": [
+        -2.64,
+        0.06
+      ]
+    },
+    "CLIP ViT-B/32: csls - prefix": {
+      "mean_a": 60.72,
+      "mean_b": 66.97,
+      "delta_pp": 6.25,
+      "ci95_pp": [
+        5.13,
+        7.42
+      ]
+    },
+    "SigLIP - CLIP ViT-B/32 (prefix)": {
+      "mean_a": 60.72,
+      "mean_b": 75.21,
+      "delta_pp": 14.49,
+      "ci95_pp": [
+        12.73,
+        16.29
+      ]
+    },
+    "NegCLIP-lite - Frozen CLIP (Cosine)": {
+      "mean_a": 60.72,
+      "mean_b": 62.33,
+      "delta_pp": 1.61,
+      "ci95_pp": [
+        0.44,
+        2.75
+      ]
+    },
+    "NegCLIP-lite - Frozen CLIP (Dual-Softmax)": {
+      "mean_a": 68.86,
+      "mean_b": 69.51,
+      "delta_pp": 0.65,
+      "ci95_pp": [
+        0.05,
+        1.26
+      ]
+    }
+  },
+  "dev_fivefold_naive_pca_i2t_r1": {
+    "original_512d": 88.0,
+    "naive_pca_512d": 53.6,
+    "naive_pca_256d": 50.6
+  }
+}

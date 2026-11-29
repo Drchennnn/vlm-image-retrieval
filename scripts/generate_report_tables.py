@@ -24,10 +24,16 @@ def main() -> None:
 
     add("# CS5489 Experimental Results Summary (Programmatically Generated)")
     add("")
+    raw_commit = final.get("provenance", {}).get("git_commit")
+    commit_label = (
+        raw_commit[:7]
+        if isinstance(raw_commit, str) and raw_commit.strip()
+        else "unavailable (code archive)"
+    )
     add(
         f"Generated directly from `reports/dev_phase1_summary.json`, `reports/dev_phase2_summary.json`, "
         f"`reports/final_test_summary.json`, and `reports/stratified_case_analysis.json` "
-        f"(protocol `{final['provenance']['protocol_version']}`, git commit `{final['provenance']['git_commit'][:7]}`)."
+        f"(protocol `{final['provenance']['protocol_version']}`, git commit `{commit_label}`)."
     )
     add("")
 
@@ -108,10 +114,16 @@ def main() -> None:
         )
     add("")
 
+    supp_path = root / "reports" / "supplementary_stats.json"
+    supp = json.loads(supp_path.read_text(encoding="utf-8")) if supp_path.exists() else None
+
+    def _fmt_pboot(p: float) -> str:
+        return "<0.002 (0/1,000)" if p <= 0.0 else f"{p:.3f}"
+
     # Table 4: Paired Bootstrap 95% CIs on Held-Out Test
-    add("## Table 4: 1,000× Image-Grouped Paired Bootstrap 95% CIs (Held-Out Test R@1)")
+    add("## Table 4: 1,000× Image-Grouped Directional Paired Bootstrap 95% CIs (Held-Out Test R@1)")
     add("")
-    add("| Comparison (B − A) | T2I ΔR@1 (95% CI) | T2I $p$ | I2T ΔR@1 (95% CI) | I2T $p$ |")
+    add("| Comparison (B − A) | T2I ΔR@1 pp (95% CI) | T2I $p_{\\text{boot}}$ | I2T ΔR@1 pp (95% CI) | I2T $p_{\\text{boot}}$ |")
     add("|---|---|---:|---|---:|")
     boot_labels = [
         ("clip_vit_b32_prefix_vs_raw", "CLIP ViT-B/32: Prefix − Raw"),
@@ -130,10 +142,22 @@ def main() -> None:
         bt = final["test_bootstrap_95ci"][key]["t2i_r1"]
         bi = final["test_bootstrap_95ci"][key]["i2t_r1"]
         add(
-            f"| {label} | {bt['diff_b_minus_a']:+.2f} `[{bt['ci_95'][0]:+.2f}, {bt['ci_95'][1]:+.2f}]` | {bt['p_value_approx']:.3f} "
-            f"| {bi['diff_b_minus_a']:+.2f} `[{bi['ci_95'][0]:+.2f}, {bi['ci_95'][1]:+.2f}]` | {bi['p_value_approx']:.3f} |"
+            f"| {label} | {bt['diff_b_minus_a']:+.2f} `[{bt['ci_95'][0]:+.2f}, {bt['ci_95'][1]:+.2f}]` | {_fmt_pboot(bt['p_value_approx'])} "
+            f"| {bi['diff_b_minus_a']:+.2f} `[{bi['ci_95'][0]:+.2f}, {bi['ci_95'][1]:+.2f}]` | {_fmt_pboot(bi['p_value_approx'])} |"
         )
     add("")
+
+    if supp is not None and "joint_mean_r1_bootstrap" in supp:
+        add(f"### Table 4b: {supp['joint_bootstrap_resamples']:,}× Joint Image-Grouped Paired Bootstrap 95% CIs (Held-Out Mean R@1)")
+        add("")
+        add("| Comparison (B − A) | Mean R@1 (A → B) | ΔMean R@1 (pp) | Joint 95% CI (pp) |")
+        add("|---|---|---:|---|")
+        for label, item in supp["joint_mean_r1_bootstrap"].items():
+            add(
+                f"| {label} | {item['mean_a']:.2f}% → {item['mean_b']:.2f}% "
+                f"| {item['delta_pp']:+.2f} | `[{item['ci95_pp'][0]:+.2f}, {item['ci95_pp'][1]:+.2f}]` |"
+            )
+        add("")
 
     # Table 5: Modality Gap & Hubness on Held-Out Test
     add("## Table 5: Modality Gap & T2I Hubness Diagnostics (Held-Out Test)")
@@ -154,10 +178,16 @@ def main() -> None:
     # Table 6: Held-Out Test 3-Way DimRed Compression + K-Means Clusters
     add("## Table 6: Held-Out Test 3-Way Dimensionality Reduction (CLIP ViT-B/32, Fit on Dev)")
     add("")
+    dr = final["test_dimred_compression_clip_vit_b32"]
+    base_512 = dr["uncentered_svd"][0]
+    add(
+        f"*Shared unprojected original baseline (512d, 1×, bypassing all transforms):* "
+        f"**{base_512['mean_R@1']:.2f}%** Mean R@1 (T2I {base_512['t2i_R@1']:.1f} / I2T {base_512['i2t_R@1']:.1f})."
+    )
+    add("")
     add("| Dim (Compression) | Naive Stacked PCA Mean R@1 (T2I / I2T) | Uncentered SVD Mean R@1 (T2I / I2T) | Modality-Centered PCA Mean R@1 (T2I / I2T) |")
     add("|---|---|---|---|")
-    dr = final["test_dimred_compression_clip_vit_b32"]
-    for i in range(len(dr["uncentered_svd"])):
+    for i in range(1, len(dr["uncentered_svd"])):
         n_r = dr["naive_pca"][i]
         u_r = dr["uncentered_svd"][i]
         m_r = dr["modality_centered_pca"][i]
@@ -168,6 +198,13 @@ def main() -> None:
             f"| {m_r['mean_R@1']:.2f}% ({m_r['t2i_R@1']:.1f} / {m_r['i2t_R@1']:.1f}) |"
         )
     add("")
+    if supp is not None and "dev_fivefold_naive_pca_i2t_r1" in supp:
+        dp = supp["dev_fivefold_naive_pca_i2t_r1"]
+        add(
+            f"- **Dev 5-Fold Full-Rank Naive PCA Diagnostic (CLIP ViT-B/32 I2T R@1)**: "
+            f"Original unprojected `{dp['original_512d']:.2f}%` → Full-rank Naive PCA (512d) `{dp['naive_pca_512d']:.2f}%` → 256d Naive PCA `{dp['naive_pca_256d']:.2f}%`."
+        )
+        add("")
 
     add("### K-Means Semantic Clusters on Dev (`CLIP ViT-B/32`, K=8, Silhouette=0.125)")
     add("")
@@ -198,8 +235,8 @@ def main() -> None:
     add("")
     thn = tr["negclip_lite"]["test_hard_neg_comp_acc"]
     add(
-        f"- **Held-out COCO Test Hard-Negative Pairwise Accuracy** (5,002 captions): "
-        f"Frozen CLIP `{thn['frozen_clip_vit_b32']:.2f}%` → NegCLIP-lite **`{thn['negclip_lite']:.2f}%`** (`{thn['delta']:+.2f}%`)."
+        f"- **Held-out COCO Test Synthetic Hard-Negative Pairwise Accuracy** (5,002 captions): "
+        f"Frozen CLIP `{thn['frozen_clip_vit_b32']:.2f}%` → NegCLIP-lite **`{thn['negclip_lite']:.2f}%`** (`{thn['delta']:+.2f} pp`)."
     )
     add("")
 

@@ -104,3 +104,44 @@ def test_run_bundle_and_cli_evaluate_and_i2t_search(tmp_path: Path, capsys) -> N
     assert search_out["direction"] == "i2t"
     assert search_out["results"][0]["caption_id"] == "101"
     assert search_out["results"][0]["is_positive"] is True
+
+
+def test_generate_report_tables_handles_missing_git_commit(tmp_path: Path) -> None:
+    """Unpacked code archives have no .git directory, so provenance.git_commit can be None."""
+    import shutil
+    import subprocess
+    import sys
+
+    repo_root = Path(__file__).resolve().parents[1]
+    for rel in (
+        "scripts/generate_report_tables.py",
+        "configs/frozen_all.json",
+        "configs/splits/coco2017_split_ids.json",
+        "reports/dev_phase1_summary.json",
+        "reports/dev_phase2_summary.json",
+        "reports/final_test_summary.json",
+        "reports/supplementary_stats.json",
+        "reports/stratified_case_analysis.json",
+    ):
+        src = repo_root / rel
+        dst = tmp_path / rel
+        dst.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copy2(src, dst)
+
+    final_path = tmp_path / "reports" / "final_test_summary.json"
+    final_data = json.loads(final_path.read_text(encoding="utf-8"))
+    final_data["provenance"]["git_commit"] = None
+    final_path.write_text(json.dumps(final_data, indent=2), encoding="utf-8")
+
+    proc = subprocess.run(
+        [sys.executable, str(tmp_path / "scripts" / "generate_report_tables.py")],
+        cwd=tmp_path,
+        capture_output=True,
+        text=True,
+        check=False,
+    )
+    assert proc.returncode == 0, f"stderr: {proc.stderr}"
+    md = (tmp_path / "reports" / "RESULTS_SUMMARY.md").read_text(encoding="utf-8")
+    assert "unavailable (code archive)" in md
+    assert "<0.002 (0/1,000)" in md
+    assert "Table 4b:" in md
