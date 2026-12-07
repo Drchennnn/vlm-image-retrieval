@@ -267,8 +267,10 @@ python scripts/generate_report_tables.py
 
 ### 4. Package Clean Standalone Code Archive
 
+Replace `12` with your Canvas group number.
+
 ```bash
-python scripts/package_code_zip.py --group <ID>
+python scripts/package_code_zip.py --group 12
 ```
 
 ---
